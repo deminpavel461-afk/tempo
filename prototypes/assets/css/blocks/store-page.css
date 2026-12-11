@@ -1,0 +1,87 @@
+.store-page {
+	background: var(--tempo-color-bg);
+	color: var(--tempo-color-text);
+	font-family: var(--tempo-font-body);
+	font-size: var(--tempo-text-base);
+	line-height: var(--tempo-leading-normal);
+	accent-color: var(--tempo-color-accent);
+	caret-color: var(--tempo-color-accent);
+
+	& ::selection {
+		background: var(--tempo-color-accent-soft);
+		color: var(--tempo-color-text);
+	}
+
+	& h1, & h2, & h3 {
+		font-family: var(--tempo-font-heading);
+		font-weight: var(--tempo-weight-bold);
+		line-height: var(--tempo-leading-tight);
+		letter-spacing: var(--tempo-tracking-tight);
+	}
+
+	& h1 { font-size: clamp(var(--tempo-text-2xl), 5vw, var(--tempo-text-4xl)); }
+	& h2 { font-size: clamp(var(--tempo-text-xl), 3vw, var(--tempo-text-3xl)); }
+	& h3 { font-size: var(--tempo-text-xl); }
+
+	& a:not(.ds-control) { color: inherit; }
+	& a:not(.ds-control):hover { text-decoration: underline; }
+	& .ds-control { text-decoration: none; }
+	& :focus-visible { outline: 2px solid var(--tempo-color-accent); outline-offset: 3px; }
+	& [hidden] { display: none !important; }
+}
+
+.store-page--admin {
+	& h1 { font-size: clamp(var(--tempo-text-2xl), 4vw, var(--tempo-text-3xl)); }
+
+	& h2, & h3 {
+		font-family: var(--tempo-font-body);
+		font-size: var(--tempo-text-xl);
+	}
+}
+
+.store-content {
+	flex: 1;
+	padding-block: var(--tempo-space-8) var(--tempo-space-20);
+
+	& > h1 + p { margin-block-start: var(--tempo-space-2); }
+}
+
+.store-section {
+	padding-block: var(--tempo-space-12);
+
+	& > h2:first-child, & > .store-heading:first-child { margin-block-end: var(--tempo-space-6); }
+
+	@media (max-width: 600px) { padding-block: var(--tempo-space-8); }
+}
+
+.store-heading {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: var(--tempo-space-4);
+	flex-wrap: wrap;
+
+	& h1 + p { margin-block-start: var(--tempo-space-2); }
+}
+
+.store-crumbs {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--tempo-space-2);
+	margin-block-end: var(--tempo-space-6);
+	color: var(--tempo-color-text-muted);
+	font-size: var(--tempo-text-sm);
+
+	& a::after { content: "/"; margin-inline-start: var(--tempo-space-2); }
+}
+
+.store-empty {
+	margin-block: var(--tempo-space-6);
+	padding: clamp(var(--tempo-space-5), 6vw, var(--tempo-space-12));
+	border: 1px solid var(--tempo-color-border);
+	border-radius: var(--tempo-radius-card);
+	background: var(--tempo-color-surface);
+
+	& p + a, & h2 + p, & h3 + p { margin-block-start: var(--tempo-space-3); }
+}

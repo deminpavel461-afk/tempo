@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Поиск по моделям, фильтры по бренду, цене и механизму.">
+	<meta name="robots" content="noindex, nofollow">
+	<link rel="icon" href="../assets/favicon/favicon.svg" type="image/svg+xml">
+	<title>Каталог часов | TEMPO</title>
+	<link rel="stylesheet" href="assets/css/main.css">
+	<script type="module" src="assets/js/main.js"></script>
+</head>
+<body class="store-page">
+	<a class="store-skip" href="#main">К основному содержанию</a>
+<header class="store-header">
+	<div class="store-header__service">
+		<div class="store-wrap store-header__service-inner">
+			<div class="store-header__offer"><svg class="store-header__icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/img/icons/store.svg#truck"></use></svg><span>Бесплатная доставка от 15 000 ₽</span><a class="store-header__service-link" href="product.html?id=classic#purchase-faq">Условия доставки</a></div>
+			<a class="store-header__support" href="#support"><svg class="store-header__icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/img/icons/store.svg#headset"></use></svg><span>Поддержка</span></a>
+		</div>
+	</div>
+	<div class="store-wrap store-header__main">
+		<a class="store-wordmark store-header__brand" href="home.html" aria-label="TEMPO, главная"><svg class="store-header__icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/img/icons/store.svg#tempo"></use></svg><span>TEMPO</span></a>
+		<nav class="store-header__nav" aria-label="Основная навигация">
+			<a href="home.html">Главная</a>
+			<a href="catalog.html" aria-current="page">Каталог</a>
+			<a href="home.html#collections">Коллекции</a>
+		</nav>
+		<form class="store-header__search" action="catalog.html" role="search">
+			<button class="store-header__icon-link" type="submit" aria-label="Найти"><svg class="store-header__icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/img/icons/store.svg#search"></use></svg></button>
+			<label class="sr-only" for="store-search">Поиск по каталогу</label>
+			<input class="store-header__query" id="store-search" name="q" type="search" placeholder="Модель или бренд" required>
+		</form>
+		<div class="store-header__actions">
+			<a class="store-header__icon-link store-header__favorite" href="catalog.html?favorites=1" aria-label="Избранное" data-favorites-link><svg class="store-header__icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/img/icons/store.svg#heart"></use></svg><span class="store-header__count" aria-hidden="true" data-favorites-count hidden>0</span></a>
+			<a class="store-header__icon-link store-header__cart" href="cart.html" aria-label="Корзина, товаров: 0" data-cart-link><svg class="store-header__icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/img/icons/store.svg#bag"></use></svg><span class="store-header__count" aria-hidden="true" data-cart-count>0</span></a>
+		</div>
+		<details class="store-header__menu">
+			<summary class="store-header__icon-link" aria-label="Меню"><svg class="store-header__icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/img/icons/store.svg#menu"></use></svg></summary>
+			<nav aria-label="Мобильная навигация">
+				<a href="home.html">Главная</a>
+				<a href="catalog.html" aria-current="page">Каталог</a>
+				<a href="home.html#collections">Коллекции</a>
+				<a href="catalog.html?favorites=1">Избранное</a>
+				<a href="product.html?id=classic#purchase-faq">Доставка</a>
+				<a href="#support">Поддержка</a>
+			</nav>
+		</details>
+	</div>
+</header>
+<main class="store-wrap store-content" id="main" data-catalog>
+	<nav class="store-crumbs" aria-label="Хлебные крошки"><a href="home.html">Главная</a><span aria-current="page">Каталог</span></nav>
+	<header class="catalog-intro"><h1 data-catalog-title>Каталог часов</h1><p data-catalog-intro>Сравните модели по цене, механизму и размеру корпуса.</p></header>
+	<nav class="catalog-categories" aria-label="Категории">
+		<a href="catalog.html" data-category="">Все</a><a href="catalog.html?category=mens" data-category="mens">Мужские</a><a href="catalog.html?category=womens" data-category="womens">Женские</a><a href="catalog.html?category=sport" data-category="sport">Спортивные</a><a href="catalog.html?category=luxury" data-category="luxury">Люксовые</a><a href="catalog.html?category=smart" data-category="smart">Умные</a><a href="catalog.html?category=accessories" data-category="accessories">Аксессуары</a>
+	</nav>
+	<div class="catalog-layout">
+		<details class="catalog-filters" data-filter-panel open>
+			<summary>Фильтры</summary>
+			<form action="catalog.html" class="store-form" data-catalog-form id="catalog-filters">
+				<div class="ds-field"><label for="catalog-query">Поиск</label><input class="ds-field__control" id="catalog-query" name="q" type="search" placeholder="Модель или бренд"></div>
+				<div class="ds-field"><label for="catalog-brand">Бренд</label><select class="ds-field__control" id="catalog-brand" name="brand"><option value="">Все бренды</option><option value="TEMPO">TEMPO</option><option value="Atelier">Atelier</option><option value="Northline">Northline</option><option value="Meridian">Meridian</option><option value="IWC">IWC</option><option value="Pulse">Pulse</option></select></div>
+				<div class="ds-field"><label for="catalog-collection">Коллекция</label><select class="ds-field__control" id="catalog-collection" name="collection"><option value="">Все коллекции</option><option value="city">Городская</option><option value="petite">Petite</option><option value="expedition">Expedition</option><option value="ocean">Ocean</option><option value="portugieser">Portugieser</option><option value="active">Active</option><option value="workshop">Workshop</option></select></div>
+				<div class="ds-field"><label for="catalog-mechanism">Механизм</label><select class="ds-field__control" id="catalog-mechanism" name="mechanism"><option value="">Все механизмы</option><option value="mechanical">Механический</option><option value="quartz">Кварцевый</option><option value="digital">Электронный</option></select></div>
+				<div class="store-form__pair">
+					<div class="ds-field"><label for="min-price">От, ₽</label><input class="ds-field__control" id="min-price" name="min" type="number" min="0" placeholder="0"></div>
+					<div class="ds-field"><label for="max-price">До, ₽</label><input class="ds-field__control" id="max-price" name="max" type="number" min="0" placeholder="60 000"></div>
+				</div>
+				<button class="ds-control ds-control--primary" type="submit">Применить</button>
+				<button class="ds-control ds-control--ghost" type="button" data-clear-filters>Сбросить фильтры</button>
+				<p class="store-error" role="alert" data-filter-error hidden></p>
+			</form>
+		</details>
+		<section class="catalog-results" aria-labelledby="results-title">
+			<h2 class="sr-only" id="results-title">Результаты</h2>
+			<div class="catalog-results__bar">
+				<p role="status" data-results-count></p>
+				<div class="ds-field"><label for="catalog-sort">Сортировка</label><select class="ds-field__control" id="catalog-sort" name="sort" form="catalog-filters"><option value="featured">Популярные</option><option value="price-asc">Сначала дешевле</option><option value="price-desc">Сначала дороже</option><option value="rating">По рейтингу</option></select></div>
+			</div>
+			<p class="catalog-results__applied" data-applied-filters hidden></p>
+			<div class="product-grid product-grid--catalog" data-products="catalog"></div>
+			<div class="store-empty" data-empty-results hidden><h3>Подходящих товаров пока нет</h3><p data-empty-copy>Сбросьте фильтры или измените запрос.</p><a class="ds-control ds-control--primary" href="catalog.html">Смотреть весь каталог</a></div>
+		</section>
+	</div>
+</main>
+<template data-product-card>
+	<article class="card product-card" data-cart-flight-source>
+		<div class="product-card__media">
+			<a href="product.html" data-product-image-link><img class="card__image" alt="" width="480" height="320" loading="lazy"></a>
+			<button class="ds-control ds-control--icon-only store-favorite product-card__favorite" type="button" aria-label="В избранное" aria-pressed="false" data-favorite><svg class="store-icon" aria-hidden="true"><use href="assets/img/icons/store.svg#heart"></use></svg></button>
+		</div>
+		<div class="product-card__copy">
+			<p class="product-card__meta" data-product-meta></p>
+			<h3 class="product-card__title"><a href="product.html" data-product-link></a></h3>
+			<div class="product-card__facts">
+				<p class="card__price" data-product-price></p>
+				<span class="product-card__rating"><svg class="store-icon" aria-hidden="true"><use href="assets/img/icons/store.svg#star"></use></svg> <span data-product-rating></span></span>
+			</div>
+			<button class="ds-control ds-control--small product-card__buy" type="button" data-cart-add>В корзину</button>
+		</div>
+	</article>
+</template>
+<footer class="store-footer" id="support">
+	<div class="store-wrap store-footer__grid">
+		<div><a class="store-wordmark" href="home.html">TEMPO</a><p>Наручные часы и аксессуары</p></div>
+		<nav aria-label="Каталог в подвале"><strong>Каталог</strong><a href="catalog.html?category=mens">Мужские часы</a><a href="catalog.html?category=womens">Женские часы</a><a href="catalog.html?category=accessories">Аксессуары</a></nav>
+		<div><strong>Поддержка</strong><p>Подбор модели, доставка и гарантия</p><a href="mailto:hello@tempo.example">hello@tempo.example</a></div>
+	</div>
+</footer>
+</body>
+</html>

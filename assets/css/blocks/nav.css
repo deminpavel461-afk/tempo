@@ -1,0 +1,3 @@
+.nav { display: flex; flex-wrap: wrap; align-items: center; gap: var(--tempo-space-3); }
+.nav__trail { display: flex; flex-wrap: wrap; gap: var(--tempo-space-2); }
+.nav__trail li + li::before { content: "/"; margin-inline-end: var(--tempo-space-2); color: var(--tempo-color-text-muted); }

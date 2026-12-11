@@ -1,0 +1,14 @@
+.badge {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--tempo-space-1);
+	padding: var(--tempo-space-1) var(--tempo-space-2);
+	border-radius: var(--tempo-radius-badge);
+	background: var(--tempo-color-accent-soft);
+	color: var(--tempo-color-accent);
+	font-weight: var(--tempo-weight-semibold);
+	font-size: var(--tempo-text-sm);
+}
+
+.badge--sm { font-size: var(--tempo-text-xs); }
+.badge--lg { font-size: var(--tempo-text-base); }

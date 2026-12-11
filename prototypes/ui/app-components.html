@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Компоненты магазина — дизайн-система TEMPO</title>
+	<link rel="stylesheet" href="../../assets/css/main.css">
+	<link rel="stylesheet" href="../assets/css/layouts/store-wrap.css">
+	<link rel="stylesheet" href="../assets/css/blocks/store-header.css">
+	<link rel="stylesheet" href="../assets/css/sections/home.css">
+	<link rel="icon" href="../../assets/favicon/favicon.svg" type="image/svg+xml">
+	<script type="module" src="../../assets/js/main.js"></script>
+</head>
+<body>
+<div class="ds-layout">
+	<aside class="ds-layout__sidebar ds-sidebar" id="ds-sidebar" data-ds-sidebar>
+		<a class="ds-sidebar__title" href="ui.html">TEMPO <span class="sr-only">— дизайн-система</span></a>
+		<button class="ds-control ds-sidebar__toggle" type="button" data-ds-toggle aria-expanded="false" aria-controls="ds-sidebar-panel">Разделы</button>
+		<div class="ds-sidebar__panel" id="ds-sidebar-panel">
+			<nav class="ds-sidebar__group" aria-label="Страницы дизайн-системы">
+				<a class="ds-sidebar__link" href="ui.html">Токены</a>
+				<a class="ds-sidebar__link" href="general.html">Общие элементы</a>
+				<a class="ds-sidebar__link ds-sidebar__link--active" href="app-components.html" aria-current="page">Компоненты магазина</a>
+			</nav>
+			<nav class="ds-sidebar__group" aria-label="Разделы страницы">
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#store-header" data-ds-anchor>Шапка магазина</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#home-hero" data-ds-anchor>Первый экран</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#store-benefits" data-ds-anchor>Гарантии и сервис</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#brand-strip" data-ds-anchor>Марки часов</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#category-tile" data-ds-anchor>Категория</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#collection-feature" data-ds-anchor>Подборка коллекции</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#catalog-search" data-ds-anchor>Поиск по каталогу</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#catalog-filters" data-ds-anchor>Фильтры каталога</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#product-card" data-ds-anchor>Карточка товара</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#product-price" data-ds-anchor>Цена товара</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#product-gallery" data-ds-anchor>Галерея товара</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#product-purchase" data-ds-anchor>Блок покупки</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#product-specifications" data-ds-anchor>Характеристики</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#product-reviews" data-ds-anchor>Отзывы покупателей</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#product-faq" data-ds-anchor>Вопросы о товаре</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#product-recommendations" data-ds-anchor>Рекомендации</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#restock-request" data-ds-anchor>Уведомление о поступлении</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#product-comparison" data-ds-anchor>Сравнение моделей</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#watch-finder" data-ds-anchor>Подбор часов</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#cart-item" data-ds-anchor>Позиция корзины</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#order-summary" data-ds-anchor>Итог заказа</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#checkout-options" data-ds-anchor>Доставка и оплата</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#order-history-item" data-ds-anchor>История заказов</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#order-tracking" data-ds-anchor>Отслеживание заказа</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#article-card" data-ds-anchor>Карточка статьи</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#store-footer" data-ds-anchor>Футер магазина</a>
+			</nav>
+		</div>
+	</aside>
+	<main class="ds-layout__main">
+		<header class="hero">
+			<div class="hero__copy">
+				<h1>Компоненты магазина</h1>
+				<p class="ds-specimen__description">Примеры шапки, каталога, страницы товара и корзины. Модели, цены, отзывы и заказы приведены для демонстрации.</p>
+				<button class="ds-control " type="button" data-tempo-theme aria-pressed="false">Тёмная тема</button>
+			</div>
+			
+		</header>
+		<section class="ds-specimen" aria-labelledby="store-header">
+	<h2 id="store-header">Шапка магазина</h2>
+<p class="ds-specimen__description">Общая шапка витрины TEMPO.</p>
+<div class="shop-preview" data-shop-preview>
+<div class="ds-specimen__row">
+<label class="ds-field"><span>Вариант</span><select class="ds-field__control" data-preview-variant><option value="desktop">Для компьютера</option><option value="mobile">Для телефона</option></select></label>
+<label class="ds-field"><span>Состояние</span><select class="ds-field__control" data-preview-state><option value="default">Обычное</option><option value="menu_open">Меню открыто</option><option value="search_open">Поиск открыт</option><option value="cart_empty">Корзина пуста</option><option value="cart_with_items">В корзине есть товары</option></select></label>
+</div>
+<div class="shop-preview__body" data-preview-body>
+<header class="store-header">
+	<div class="store-header__service">
+		<div class="store-wrap store-header__service-inner">
+			<div class="store-header__offer"><svg class="store-header__icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="../assets/img/icons/store.svg#truck"></use></svg><span>Бесплатная доставка от 15 000 ₽</span><a class="store-header__service-link" href="#product-faq">Условия доставки</a></div>
+			<a class="store-header__support" href="#store-footer"><svg class="store-header__icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="../assets/img/icons/store.svg#headset"></use></svg><span>Поддержка</span></a>
+		</div>
+	</div>
+	<div class="store-wrap store-header__main">
+		<a class="store-wordmark store-header__brand" href="#home-hero" aria-label="TEMPO, главная"><svg class="store-header__icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="../assets/img/icons/store.svg#tempo"></use></svg><span>TEMPO</span></a>
+		<nav class="store-header__nav" aria-label="Основная навигация">
+			<a href="#home-hero" aria-current="page">Главная</a>
+			<a href="#catalog-filters">Каталог</a>
+			<a href="#collection-feature">Коллекции</a>
+		</nav>
+		<form class="store-header__search" action="../catalog.html" role="search">
+			<button class="store-header__icon-link" type="submit" aria-label="Найти"><svg class="store-header__icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="../assets/img/icons/store.svg#search"></use></svg></button>
+			<label class="sr-only" for="store-search">Поиск по каталогу</label>
+			<input class="store-header__query" id="store-search" name="q" type="search" placeholder="Модель или бренд" required>
+		</form>
+		<div class="store-header__actions">
+			<a class="store-header__icon-link store-header__account" href="#order-history-item" aria-label="Личный кабинет"><svg class="store-header__icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="../assets/img/icons/store.svg#account"></use></svg></a>
+			<a class="store-header__icon-link store-header__favorite store-header__favorite--active" href="#product-card" aria-label="Избранное, товаров: 1"><svg class="store-header__icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="../assets/img/icons/store.svg#heart"></use></svg><span class="store-header__count" aria-hidden="true">1</span></a>
+			<a class="store-header__icon-link store-header__cart" href="#cart-item" aria-label="Корзина, товаров: 2"><svg class="store-header__icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="../assets/img/icons/store.svg#bag"></use></svg><span class="store-header__count" aria-hidden="true">2</span></a>
+		</div>
+		<details class="store-header__menu" data-preview-menu>
+			<summary class="store-header__icon-link" aria-label="Меню"><svg class="store-header__icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="../assets/img/icons/store.svg#menu"></use></svg></summary>
+			<nav aria-label="Мобильная навигация">
+				<a href="#home-hero" aria-current="page">Главная</a>
+				<a href="#catalog-filters">Каталог</a>
+				<a href="#collection-feature">Коллекции</a>
+				<a href="#product-card">Избранное</a>
+				<a href="#order-history-item">Личный кабинет</a>
+				<a href="#product-faq">Доставка</a>
+				<a href="#store-footer">Поддержка</a>
+			</nav>
+		</details>
+	</div>
+</header>
+</div>
+<p class="shop-preview__status" role="status" data-preview-message hidden></p>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="home-hero">
+	<h2 id="home-hero">Первый экран</h2>
+<p class="ds-specimen__description">Первый экран главной с предложением и переходом в каталог.</p>
+<div class="shop-preview" data-shop-preview>
+<div class="ds-specimen__row">
+<label class="ds-field"><span>Вариант</span><select class="ds-field__control" data-preview-variant><option value="desktop">Для компьютера</option><option value="mobile">Для телефона</option></select></label>
+</div>
+<div class="shop-preview__body" data-preview-body>
+<section class="home-hero" aria-labelledby="hero-sample-title">
+	<div class="store-wrap home-hero__grid">
+		<div class="home-hero__copy">
+			<h3 class="home-hero__title" id="hero-sample-title">Наручные часы <span class="home-hero__title-line">с гарантией оригинальности</span></h3>
+			<p>Механика, кварц и умные часы. Выберите модель для работы, поездок или подарка.</p>
+			<div class="home-hero__actions">
+			<a class="ds-control ds-control--primary home-hero__catalog" href="#category-tile">Смотреть каталог <svg class="home-hero__icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="../assets/img/icons/store.svg#arrow"></use></svg></a>
+			<a class="ds-control home-hero__model" href="../product.html?id=iwc-portugieser">Смотреть модель <svg class="home-hero__icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="../assets/img/icons/store.svg#arrow"></use></svg></a>
+			</div>
+		</div>
+		<figure class="home-hero__art">
+			<img src="../assets/img/tempo-luxury-hero.png" alt="Часы с тёмным циферблатом и коричневым кожаным ремешком на фоне гор" width="2172" height="724" loading="lazy">
+		</figure>
+		<aside class="home-hero__featured" aria-label="Модель на первом экране">
+			<h4 class="home-hero__featured-title">IWC Portugieser Perpetual Calendar</h4>
+			<p class="home-hero__featured-price">2&nbsp;490&nbsp;000&nbsp;₽</p>
+			<a class="home-hero__featured-link" href="../product.html?id=iwc-portugieser">Смотреть модель <svg class="home-hero__icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="../assets/img/icons/store.svg#arrow"></use></svg></a>
+		</aside>
+		<ul class="home-hero__benefits" aria-label="Преимущества магазина">
+			<li><svg class="home-hero__icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="../assets/img/icons/store.svg#truck"></use></svg><strong>Бесплатная доставка</strong><span>От 15 000 ₽</span></li>
+			<li><svg class="home-hero__icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="../assets/img/icons/store.svg#shield"></use></svg><strong>Оригинальные часы</strong><span>Документы и гарантия</span></li>
+			<li><svg class="home-hero__icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="../assets/img/icons/store.svg#return"></use></svg><strong>Возврат</strong><span>Условия до покупки</span></li>
+			<li><svg class="home-hero__icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="../assets/img/icons/store.svg#headset"></use></svg><strong>Поддержка</strong><span>Поможем с выбором</span></li>
+		</ul>
+	</div>
+</section>
+</div>
+<p class="shop-preview__status" role="status" data-preview-message hidden></p>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="store-benefits">
+	<h2 id="store-benefits">Гарантии и сервис</h2>
+<p class="ds-specimen__description">Сведения об оригинальности, доставке, возврате и поддержке на главной и странице товара.</p>
+<div class="shop-preview" data-shop-preview>
+<div class="ds-specimen__row">
+<label class="ds-field"><span>Вариант</span><select class="ds-field__control" data-preview-variant><option value="homepage">На главной</option><option value="product">На странице товара</option><option value="checkout">При оформлении</option></select></label>
+</div>
+<div class="shop-preview__body" data-preview-body><ul class="ds-specimen__row"><li class="ds-specimen__stack"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg><strong>Оригинальность</strong><span>Гарантия подлинности</span></li>
+<li class="ds-specimen__stack"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg><strong>Доставка</strong><span>Стоимость при оформлении</span></li>
+<li class="ds-specimen__stack"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg><strong>Возврат</strong><span>Условия в заказе</span></li></ul><a href="#product-faq">Условия покупки</a></div>
+<p class="shop-preview__status" role="status" data-preview-message hidden></p>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="brand-strip">
+	<h2 id="brand-strip">Марки часов</h2>
+<p class="ds-specimen__description">Переходы к брендам из фактического ассортимента.</p>
+<div class="shop-preview" data-shop-preview>
+<div class="ds-specimen__row">
+<label class="ds-field"><span>Вариант</span><select class="ds-field__control" data-preview-variant><option value="brand_logos">Логотипы</option><option value="brand_names">Названия</option></select></label>
+</div>
+<div class="shop-preview__body" data-preview-body><nav class="shop-preview__bar" aria-label="Бренды"><a href="#product-card"><strong>TEMPO</strong></a><a href="#product-specifications">Механическая серия</a></nav></div>
+<p class="shop-preview__status" role="status" data-preview-message hidden></p>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="category-tile">
+	<h2 id="category-tile">Категория</h2>
+<p class="ds-specimen__description">Переход к категории часов или аксессуаров на главной и в каталоге.</p>
+<div class="shop-preview" data-shop-preview>
+<div class="ds-specimen__row">
+<label class="ds-field"><span>Вариант</span><select class="ds-field__control" data-preview-variant><option value="watches">Часы</option><option value="accessories">Аксессуары</option></select></label>
+<label class="ds-field"><span>Состояние</span><select class="ds-field__control" data-preview-state><option value="default">Обычное</option><option value="hover">Наведение</option><option value="focus">Фокус</option></select></label>
+</div>
+<div class="shop-preview__body" data-preview-body><article class="card"><img class="card__image shop-preview__photo" src="../../assets/img/tempo-watch.jpg" alt="Стальные часы с графитовым циферблатом" width="768" height="512" loading="lazy"><h3>Мужские часы</h3><a href="#catalog-filters">Открыть категорию</a></article></div>
+<p class="shop-preview__status" role="status" data-preview-message hidden></p>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="collection-feature">
+	<h2 id="collection-feature">Подборка коллекции</h2>
+<p class="ds-specimen__description">Фотоподборка с переходом в коллекцию.</p>
+<div class="shop-preview" data-shop-preview>
+<div class="ds-specimen__row">
+<label class="ds-field"><span>Вариант</span><select class="ds-field__control" data-preview-variant><option value="mens_watches">Мужская коллекция</option><option value="womens_watches">Женская коллекция</option></select></label>
+</div>
+<div class="shop-preview__body" data-preview-body><div class="hero hero--product"><img class="card__image shop-preview__photo" src="../../assets/img/tempo-watch.jpg" alt="Стальные часы с графитовым циферблатом" width="768" height="512" loading="lazy"><div class="hero__copy"><h3>Городская коллекция</h3><p>Стальные модели с лаконичным циферблатом.</p><a href="#product-card">Смотреть коллекцию</a></div></div></div>
+<p class="shop-preview__status" role="status" data-preview-message hidden></p>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="catalog-search">
+	<h2 id="catalog-search">Поиск по каталогу</h2>
+<p class="ds-specimen__description">Поиск по моделям, брендам и коллекциям.</p>
+<div class="shop-preview" data-shop-preview>
+<div class="ds-specimen__row">
+<label class="ds-field"><span>Вариант</span><select class="ds-field__control" data-preview-variant><option value="header">В шапке</option><option value="catalog">В каталоге</option></select></label>
+<label class="ds-field"><span>Состояние</span><select class="ds-field__control" data-preview-state><option value="idle">Ожидание запроса</option><option value="typing">Ввод запроса</option><option value="loading">Загрузка</option><option value="has_results">Есть результаты</option><option value="empty">Пока пусто</option><option value="error">Ошибка</option></select></label>
+</div>
+<div class="shop-preview__body" data-preview-body><form class="card" data-ds-form><label class="ds-field"><span>Модель или бренд</span><input class="ds-field__control" type="search" list="catalog-search-options" required><datalist id="catalog-search-options"><option value="TEMPO Classic 39"><option value="Городская серия"></datalist></label>
+<div class="ds-specimen__row">
+<button class="ds-control ds-control--primary" type="submit">Найти</button>
+<button class="ds-control" type="reset">Очистить</button>
+</div>
+<a href="#product-card">TEMPO Classic 39</a><output aria-live="polite"></output></form></div>
+<p class="shop-preview__status" role="status" data-preview-message hidden></p>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="catalog-filters">
+	<h2 id="catalog-filters">Фильтры каталога</h2>
+<p class="ds-specimen__description">Фильтрация и сортировка каталога с видимыми выбранными параметрами.</p>
+<div class="shop-preview" data-shop-preview>
+<div class="ds-specimen__row">
+<label class="ds-field"><span>Вариант</span><select class="ds-field__control" data-preview-variant><option value="sidebar">Боковая панель</option><option value="mobile_panel">Мобильная панель</option></select></label>
+<label class="ds-field"><span>Состояние</span><select class="ds-field__control" data-preview-state><option value="default">Обычное</option><option value="applied">Фильтры применены</option><option value="loading">Загрузка</option><option value="empty">Пока пусто</option></select></label>
+</div>
+<div class="shop-preview__body" data-preview-body><form class="card" data-ds-form><div class="ds-specimen__grid">
+<label class="ds-field"><span>Бренд</span><select class="ds-field__control"><option>Все бренды</option><option>TEMPO</option></select></label>
+<label class="ds-field"><span>Коллекция</span><select class="ds-field__control"><option>Все коллекции</option><option>Городская</option></select></label>
+<label class="ds-field"><span>Механизм</span><select class="ds-field__control"><option>Любой</option><option>Механический</option><option>Кварцевый</option></select></label>
+<label class="ds-field"><span>Цена до</span><input class="ds-field__control" type="range" min="2000" max="50000" value="30000"></label>
+<label class="ds-field"><span>Сортировать</span><select class="ds-field__control"><option>По популярности</option><option>По цене</option></select></label>
+</div>
+<div data-ds-dismissible><span class="badge">Механические</span> <button class="ds-control " type="button" data-ds-dismiss>Убрать фильтр</button></div>
+<div class="ds-specimen__row">
+<button class="ds-control ds-control--primary" type="submit">Показать 12 моделей</button>
+<button class="ds-control" type="reset">Сбросить</button>
+</div><output aria-live="polite"></output></form></div>
+<p class="shop-preview__status" role="status" data-preview-message hidden></p>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="product-card">
+	<h2 id="product-card">Карточка товара</h2>
+<p class="ds-specimen__description">Краткое представление товарной позиции в каталоге, подборках и избранном.</p>
+<div class="shop-preview" data-shop-preview>
+<div class="ds-specimen__row">
+<label class="ds-field"><span>Вариант</span><select class="ds-field__control" data-preview-variant><option value="catalog">В каталоге</option><option value="bestseller">Бестселлеры</option><option value="favorite">Избранное</option><option value="recommended">Рекомендации</option></select></label>
+<label class="ds-field"><span>Состояние</span><select class="ds-field__control" data-preview-state><option value="default">Обычное</option><option value="favorited">В избранном</option><option value="selected_for_comparison">В сравнении</option><option value="added_to_cart">Добавлено в корзину</option><option value="out_of_stock">Нет в наличии</option><option value="loading">Загрузка</option></select></label>
+</div>
+<div class="shop-preview__body" data-preview-body><article class="card"><img class="card__image shop-preview__photo" src="../../assets/img/tempo-watch.jpg" alt="Стальные часы с графитовым циферблатом" width="768" height="512" loading="lazy"><div><span class="badge">Бестселлер</span> <button class="ds-control ds-control--icon-only" type="button" aria-label="В избранное" data-preview-action="favorited"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 9c0 5-8 9-8 9S4 14 4 9a4 4 0 0 1 8-1 4 4 0 0 1 8 1z"/></svg></button></div><h3><a href="#product-purchase">TEMPO Classic 39</a></h3><p class="card__price"><del>24 900 ₽</del> <strong>21 900 ₽</strong> <span class="badge">−3 000 ₽</span></p><p>4,8 из 5</p><p data-preview-availability class="shop-preview__status">В наличии</p><div class="ds-specimen__row">
+<button class="ds-control " type="button" data-preview-action="selected_for_comparison">Сравнить</button>
+<button class="ds-control ds-control--primary" type="button" data-preview-action="added">В корзину</button>
+</div></article></div>
+<p class="shop-preview__status" role="status" data-preview-message hidden></p>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="product-price">
+	<h2 id="product-price">Цена товара</h2>
+<p class="ds-specimen__description">Цена позиции и сведения о скидке в карточке, корзине и блоке покупки.</p>
+<div class="shop-preview" data-shop-preview>
+<div class="ds-specimen__row">
+<label class="ds-field"><span>Вариант</span><select class="ds-field__control" data-preview-variant><option value="regular">Обычная цена</option><option value="discounted">Цена со скидкой</option></select></label>
+<label class="ds-field"><span>Состояние</span><select class="ds-field__control" data-preview-state><option value="available">В наличии</option><option value="unavailable">Недоступно</option></select></label>
+</div>
+<div class="shop-preview__body" data-preview-body><p class="card__price"><del>24 900 ₽</del> <strong>21 900 ₽</strong> <span class="badge">−3 000 ₽</span></p></div>
+<p class="shop-preview__status" role="status" data-preview-message hidden></p>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="product-gallery">
+	<h2 id="product-gallery">Галерея товара</h2>
+<p class="ds-specimen__description">Галерея часов или аксессуара на странице товара.</p>
+<div class="shop-preview" data-shop-preview>
+<div class="ds-specimen__row">
+<label class="ds-field"><span>Вариант</span><select class="ds-field__control" data-preview-variant><option value="single_image">Одно фото</option><option value="multiple_images">Несколько фото</option></select></label>
+<label class="ds-field"><span>Состояние</span><select class="ds-field__control" data-preview-state><option value="default">Обычное</option><option value="selected_image">Выбран другой кадр</option><option value="loading">Загрузка</option><option value="image_unavailable">Фото недоступно</option></select></label>
+</div>
+<div class="shop-preview__body" data-preview-body><figure class="shop-preview" data-preview-gallery><img class="card__image shop-preview__photo" src="../../assets/img/tempo-watch.jpg" alt="Часы целиком" width="768" height="512" loading="lazy"><div class="shop-preview__thumbs"><button class="ds-control shop-preview__thumb" type="button" data-preview-frame="0" aria-label="Общий вид" aria-pressed="true"><img class="card__image " src="../../assets/img/tempo-watch.jpg" alt="" width="768" height="512" loading="lazy"></button>
+<button class="ds-control shop-preview__thumb" type="button" data-preview-frame="1" aria-label="Циферблат" aria-pressed="false"><img class="card__image shop-preview__photo--detail" src="../../assets/img/tempo-watch-detail.jpg" alt="" width="768" height="512" loading="lazy"></button></div><div class="ds-specimen__row">
+<button class="ds-control " type="button" data-preview-gallery-step="-1">Назад</button>
+<output aria-live="polite">1 / 2</output>
+<button class="ds-control " type="button" data-preview-gallery-step="1">Вперёд</button>
+</div></figure></div>
+<p class="shop-preview__status" role="status" data-preview-message hidden></p>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="product-purchase">
+	<h2 id="product-purchase">Блок покупки</h2>
+<p class="ds-specimen__description">Информация для выбора и покупки рядом с галереей товара.</p>
+<div class="shop-preview" data-shop-preview>
+<div class="ds-specimen__row">
+<label class="ds-field"><span>Вариант</span><select class="ds-field__control" data-preview-variant><option value="watch">Часы</option><option value="accessory">Аксессуар</option></select></label>
+<label class="ds-field"><span>Состояние</span><select class="ds-field__control" data-preview-state><option value="available">В наличии</option><option value="adding">Добавляем в корзину</option><option value="added">Добавлено в корзину</option><option value="out_of_stock">Нет в наличии</option><option value="restock_requested">Уведомление настроено</option><option value="error">Ошибка</option></select></label>
+</div>
+<div class="shop-preview__body" data-preview-body><article class="card"><h3>TEMPO Classic 39</h3><p>Стальной корпус, графитовый циферблат.</p><a href="#product-reviews">4,8 из 5 · 12 отзывов</a><p class="card__price"><del>24 900 ₽</del> <strong>21 900 ₽</strong> <span class="badge">−3 000 ₽</span></p><p data-preview-availability class="shop-preview__status">В наличии</p><div class="ds-specimen__row">
+<button class="ds-control ds-control--primary" type="button" data-preview-action="added">В корзину</button>
+<button class="ds-control ds-control--icon-only" type="button" aria-label="В избранное" data-preview-action="favorited"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 9c0 5-8 9-8 9S4 14 4 9a4 4 0 0 1 8-1 4 4 0 0 1 8 1z"/></svg></button>
+</div><a href="#restock-request">Сообщить о поступлении</a><ul class="ds-specimen__row"><li class="ds-specimen__stack"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg><strong>Оригинальность</strong><span>Гарантия подлинности</span></li>
+<li class="ds-specimen__stack"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg><strong>Доставка</strong><span>Стоимость при оформлении</span></li>
+<li class="ds-specimen__stack"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg><strong>Возврат</strong><span>Условия в заказе</span></li></ul></article></div>
+<p class="shop-preview__status" role="status" data-preview-message hidden></p>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="product-specifications">
+	<h2 id="product-specifications">Характеристики</h2>
+<p class="ds-specimen__description">Ключевые особенности и технические характеристики товара.</p>
+<div class="shop-preview" data-shop-preview>
+<div class="ds-specimen__row">
+<label class="ds-field"><span>Вариант</span><select class="ds-field__control" data-preview-variant><option value="watch">Часы</option><option value="smart_watch">Умные часы</option><option value="accessory">Аксессуар</option></select></label>
+</div>
+<div class="shop-preview__body" data-preview-body><div class="ds-specimen__stack">
+<ul class="ds-specimen__row"><li class="ds-specimen__stack"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg><strong>39 мм</strong><span>Диаметр корпуса</span></li>
+<li class="ds-specimen__stack"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg><strong>5 ATM</strong><span>Водозащита</span></li></ul>
+<div class="ds-specimen__table"><table><caption class="sr-only">Характеристики</caption><thead><tr><th scope="col">Параметр</th><th scope="col">Значение</th></tr></thead><tbody><tr><th scope="row">Механизм</th><td>Автоматический</td></tr>
+<tr><th scope="row">Стекло</th><td>Сапфировое</td></tr>
+<tr><th scope="row">Браслет</th><td>Стальной</td></tr></tbody></table></div>
+</div></div>
+<p class="shop-preview__status" role="status" data-preview-message hidden></p>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="product-reviews">
+	<h2 id="product-reviews">Отзывы покупателей</h2>
+<p class="ds-specimen__description">Сводный рейтинг и отзывы о товаре.</p>
+<div class="shop-preview" data-shop-preview>
+<div class="ds-specimen__row">
+<label class="ds-field"><span>Вариант</span><select class="ds-field__control" data-preview-variant><option value="summary">Сводка</option><option value="full_list">Все отзывы</option></select></label>
+<label class="ds-field"><span>Состояние</span><select class="ds-field__control" data-preview-state><option value="loading">Загрузка</option><option value="has_reviews">Есть отзывы</option><option value="empty">Пока пусто</option><option value="error">Ошибка</option></select></label>
+</div>
+<div class="shop-preview__body" data-preview-body><article class="card"><p><strong>4,8 из 5</strong> · 12 отзывов</p><div><strong>Анна М.</strong> <time datetime="2026-11-20">20 ноября</time> <span class="badge">5 из 5</span></div><p>Размер 39 мм удобно сидит на запястье.</p><button class="ds-control " type="button" data-preview-action="has_reviews">Оставить отзыв</button></article></div>
+<p class="shop-preview__status" role="status" data-preview-message hidden></p>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="product-faq">
+	<h2 id="product-faq">Вопросы о товаре</h2>
+<p class="ds-specimen__description">Вопросы о конкретном товаре и условиях его покупки.</p>
+<div class="shop-preview" data-shop-preview>
+<div class="ds-specimen__row">
+<label class="ds-field"><span>Вариант</span><select class="ds-field__control" data-preview-variant><option value="model_questions">Вопросы о модели</option><option value="purchase_questions">Вопросы о покупке</option></select></label>
+<label class="ds-field"><span>Состояние</span><select class="ds-field__control" data-preview-state><option value="collapsed">Свёрнут</option><option value="expanded">Развёрнут</option></select></label>
+</div>
+<div class="shop-preview__body" data-preview-body><div data-accordion="single"><details class="ds-disclosure"><summary>Подойдёт ли ремешок шириной 20 мм?</summary><p>Для этой модели ширина крепления составляет 20 мм.</p></details>
+<details class="ds-disclosure"><summary>Где посмотреть условия доставки?</summary><p>Способ и стоимость доставки можно выбрать при оформлении заказа.</p></details></div></div>
+<p class="shop-preview__status" role="status" data-preview-message hidden></p>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="product-recommendations">
+	<h2 id="product-recommendations">Рекомендации</h2>
+<p class="ds-specimen__description">Рекомендации на странице товара.</p>
+<div class="shop-preview" data-shop-preview>
+<div class="ds-specimen__row">
+<label class="ds-field"><span>Вариант</span><select class="ds-field__control" data-preview-variant><option value="similar_models">Похожие модели</option><option value="compatible_accessories">Совместимые аксессуары</option></select></label>
+<label class="ds-field"><span>Состояние</span><select class="ds-field__control" data-preview-state><option value="loading">Загрузка</option><option value="has_items">Есть товары</option><option value="empty">Пока пусто</option></select></label>
+</div>
+<div class="shop-preview__body" data-preview-body><div class="ds-specimen__stack">
+<h3>Похожие модели</h3>
+<div class="ds-specimen__grid">
+<article class="card"><img class="card__image shop-preview__photo" src="../../assets/img/tempo-watch.jpg" alt="Стальные часы с графитовым циферблатом" width="768" height="512" loading="lazy"><div><span class="badge">Бестселлер</span> <button class="ds-control ds-control--icon-only" type="button" aria-label="В избранное" data-preview-action="favorited"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 9c0 5-8 9-8 9S4 14 4 9a4 4 0 0 1 8-1 4 4 0 0 1 8 1z"/></svg></button></div><h3><a href="#product-purchase">TEMPO Classic 39</a></h3><p class="card__price"><del>24 900 ₽</del> <strong>21 900 ₽</strong> <span class="badge">−3 000 ₽</span></p><p>4,8 из 5</p><p data-preview-availability class="shop-preview__status">В наличии</p><div class="ds-specimen__row">
+<button class="ds-control " type="button" data-preview-action="selected_for_comparison">Сравнить</button>
+<button class="ds-control ds-control--primary" type="button" data-preview-action="added">В корзину</button>
+</div></article>
+<article class="card"><img class="card__image shop-preview__photo" src="../../assets/img/tempo-watch.jpg" alt="Стальные часы с графитовым циферблатом" width="768" height="512" loading="lazy"><div><span class="badge">Бестселлер</span> <button class="ds-control ds-control--icon-only" type="button" aria-label="В избранное" data-preview-action="favorited"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 9c0 5-8 9-8 9S4 14 4 9a4 4 0 0 1 8-1 4 4 0 0 1 8 1z"/></svg></button></div><h3><a href="#product-purchase">TEMPO Classic 39 · Сталь</a></h3><p class="card__price"><del>24 900 ₽</del> <strong>21 900 ₽</strong> <span class="badge">−3 000 ₽</span></p><p>4,8 из 5</p><p data-preview-availability class="shop-preview__status">В наличии</p><div class="ds-specimen__row">
+<button class="ds-control " type="button" data-preview-action="selected_for_comparison">Сравнить</button>
+<button class="ds-control ds-control--primary" type="button" data-preview-action="added">В корзину</button>
+</div></article>
+</div>
+</div></div>
+<p class="shop-preview__status" role="status" data-preview-message hidden></p>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="restock-request">
+	<h2 id="restock-request">Уведомление о поступлении</h2>
+<p class="ds-specimen__description">Запрос уведомления о поступлении отсутствующего товара.</p>
+<div class="shop-preview" data-shop-preview>
+<div class="ds-specimen__row">
+<label class="ds-field"><span>Вариант</span><select class="ds-field__control" data-preview-variant><option value="inline">Встроенная форма</option><option value="modal">В диалоге</option></select></label>
+<label class="ds-field"><span>Состояние</span><select class="ds-field__control" data-preview-state><option value="default">Обычное</option><option value="submitting">Отправляем</option><option value="confirmed">Подтверждено</option><option value="error">Ошибка</option></select></label>
+</div>
+<div class="shop-preview__body" data-preview-body><form class="card" data-ds-form><p>TEMPO Classic 39</p>
+<label class="ds-field"><span>Электронная почта</span><input class="ds-field__control" type="email" required></label>
+<button class="ds-control ds-control--primary" type="submit">Сообщить о поступлении</button><output aria-live="polite"></output></form></div>
+<p class="shop-preview__status" role="status" data-preview-message hidden></p>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="product-comparison">
+	<h2 id="product-comparison">Сравнение моделей</h2>
+<p class="ds-specimen__description">Сравнение выбранных моделей часов по общим параметрам.</p>
+<div class="shop-preview" data-shop-preview>
+<div class="ds-specimen__row">
+<label class="ds-field"><span>Вариант</span><select class="ds-field__control" data-preview-variant><option value="table">Таблица</option><option value="mobile">Для телефона</option></select></label>
+<label class="ds-field"><span>Состояние</span><select class="ds-field__control" data-preview-state><option value="empty">Пока пусто</option><option value="one_model">Выбрана одна модель</option><option value="comparable">Модели выбраны</option><option value="error">Ошибка</option></select></label>
+</div>
+<div class="shop-preview__body" data-preview-body><div class="ds-specimen__stack">
+<label class="ds-field"><span>Только отличия</span><input class="ds-field__control" type="checkbox" ></label>
+<div class="ds-specimen__table"><table><caption class="sr-only">Сравнение</caption><thead><tr><th scope="col">Характеристика</th><th scope="col"><a href="#product-card">Classic 39</a></th><th scope="col"><a href="#product-card">Classic 42</a></th></tr></thead><tbody><tr><th scope="row">Диаметр</th><td>39 мм</td><td>42 мм</td></tr>
+<tr><th scope="row">Цена</th><td>21 900 ₽</td><td>24 900 ₽</td></tr>
+<tr><th scope="row">Действия</th><td><button class="ds-control ds-control--primary" type="button" data-preview-action="added">В корзину</button></td><td><button class="ds-control " type="button" data-preview-action="one_model">Убрать из сравнения</button></td></tr></tbody></table></div>
+</div></div>
+<p class="shop-preview__status" role="status" data-preview-message hidden></p>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="watch-finder">
+	<h2 id="watch-finder">Подбор часов</h2>
+<p class="ds-specimen__description">Подбор часов под стиль, задачу и бюджет покупателя.</p>
+<div class="shop-preview" data-shop-preview>
+<div class="ds-specimen__row">
+<label class="ds-field"><span>Вариант</span><select class="ds-field__control" data-preview-variant><option value="questionnaire">Опрос</option><option value="results">Результаты</option></select></label>
+<label class="ds-field"><span>Состояние</span><select class="ds-field__control" data-preview-state><option value="default">Обычное</option><option value="partially_answered">Ответы даны частично</option><option value="loading">Загрузка</option><option value="matches">Есть подходящие модели</option><option value="no_matches">Совпадений нет</option><option value="error">Ошибка</option></select></label>
+</div>
+<div class="shop-preview__body" data-preview-body><form class="card" data-ds-form><label class="ds-field"><span>Стиль</span><select class="ds-field__control"><option>Деловой</option><option>Повседневный</option><option>Спортивный</option></select></label>
+<label class="ds-field"><span>Для чего нужны часы</span><select class="ds-field__control"><option>На каждый день</option><option>В подарок</option></select></label>
+<label class="ds-field"><span>Бюджет</span><select class="ds-field__control"><option>До 20 000 ₽</option><option>До 30 000 ₽</option></select></label>
+<div class="ds-specimen__row">
+<button class="ds-control ds-control--primary" type="submit">Подобрать</button>
+<button class="ds-control" type="reset">Сбросить</button>
+</div>
+<a href="#product-card">Посмотреть Classic 39</a><output aria-live="polite"></output></form></div>
+<p class="shop-preview__status" role="status" data-preview-message hidden></p>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="cart-item">
+	<h2 id="cart-item">Позиция корзины</h2>
+<p class="ds-specimen__description">Позиция корзины с количеством и суммой.</p>
+<div class="shop-preview" data-shop-preview>
+<div class="ds-specimen__row">
+<label class="ds-field"><span>Вариант</span><select class="ds-field__control" data-preview-variant><option value="watch">Часы</option><option value="accessory">Аксессуар</option></select></label>
+<label class="ds-field"><span>Состояние</span><select class="ds-field__control" data-preview-state><option value="default">Обычное</option><option value="updating">Обновляем</option><option value="unavailable">Недоступно</option><option value="error">Ошибка</option></select></label>
+</div>
+<div class="shop-preview__body" data-preview-body><article class="card" data-ds-dismissible><div class="hero hero--product"><img class="card__image shop-preview__photo" src="../../assets/img/tempo-watch.jpg" alt="Стальные часы с графитовым циферблатом" width="768" height="512" loading="lazy"><div class="hero__copy"><a href="#product-card">TEMPO Classic 39</a><p class="card__price"><del>24 900 ₽</del> <strong>21 900 ₽</strong> <span class="badge">−3 000 ₽</span></p><label class="ds-field"><span>Количество</span><input class="ds-field__control" type="number" min="1" value="1"></label><p data-preview-availability class="shop-preview__status">В наличии</p><strong>Итого 21 900 ₽</strong><button class="ds-control ds-control--danger" type="button" data-ds-dismiss>Удалить</button></div></div></article></div>
+<p class="shop-preview__status" role="status" data-preview-message hidden></p>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="order-summary">
+	<h2 id="order-summary">Итог заказа</h2>
+<p class="ds-specimen__description">Итог корзины и заказа с разбивкой стоимости.</p>
+<div class="shop-preview" data-shop-preview>
+<div class="ds-specimen__row">
+<label class="ds-field"><span>Вариант</span><select class="ds-field__control" data-preview-variant><option value="cart">Корзина</option><option value="checkout">При оформлении</option><option value="confirmation">Подтверждение</option></select></label>
+<label class="ds-field"><span>Состояние</span><select class="ds-field__control" data-preview-state><option value="default">Обычное</option><option value="recalculating">Пересчитываем сумму</option><option value="promo_applied">Промокод применён</option><option value="invalid_promo">Промокод не подходит</option><option value="delivery_unknown">Доставка не рассчитана</option></select></label>
+</div>
+<div class="shop-preview__body" data-preview-body><form class="card" data-ds-form><div class="ds-specimen__table"><table><caption class="sr-only">Стоимость</caption><thead><tr><th scope="col">Позиция</th><th scope="col">Сумма</th></tr></thead><tbody><tr><th scope="row">Товары</th><td>21 900 ₽</td></tr>
+<tr><th scope="row">Доставка</th><td>0 ₽</td></tr>
+<tr><th scope="row">Скидка</th><td>3 000 ₽</td></tr>
+<tr><th scope="row">Итого</th><td>21 900 ₽</td></tr></tbody></table></div>
+<label class="ds-field"><span>Промокод</span><input class="ds-field__control" type="text" ></label>
+<p class="ds-specimen__description">Бесплатная доставка при выполнении условий заказа.</p>
+<button class="ds-control ds-control--primary" type="submit">Перейти к оформлению</button><output aria-live="polite"></output></form></div>
+<p class="shop-preview__status" role="status" data-preview-message hidden></p>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="checkout-options">
+	<h2 id="checkout-options">Доставка и оплата</h2>
+<p class="ds-specimen__description">Контакты покупателя и выбор способов доставки и оплаты.</p>
+<div class="shop-preview" data-shop-preview>
+<div class="ds-specimen__row">
+<label class="ds-field"><span>Вариант</span><select class="ds-field__control" data-preview-variant><option value="delivery_selection">Выбор доставки</option><option value="payment_selection">Выбор оплаты</option></select></label>
+<label class="ds-field"><span>Состояние</span><select class="ds-field__control" data-preview-state><option value="default">Обычное</option><option value="selected">Выбрано</option><option value="calculating">Считаем доставку</option><option value="submitting">Отправляем</option><option value="payment_pending">Ожидаем оплату</option><option value="error">Ошибка</option></select></label>
+</div>
+<div class="shop-preview__body" data-preview-body><form class="card" data-ds-form><label class="ds-field"><span>Телефон</span><input class="ds-field__control" type="tel" required></label>
+<label class="ds-field"><span>Доставка</span><select class="ds-field__control"><option>Курьер</option><option>Пункт выдачи</option></select></label>
+<label class="ds-field"><span>Адрес</span><input class="ds-field__control" type="text" required></label>
+<label class="ds-field"><span>Оплата</span><select class="ds-field__control"><option>Картой онлайн</option><option>При получении</option></select></label>
+<p class="ds-specimen__description">Способ оплаты можно изменить до подтверждения.</p>
+<button class="ds-control ds-control--primary" type="submit">Продолжить</button><output aria-live="polite"></output></form></div>
+<p class="shop-preview__status" role="status" data-preview-message hidden></p>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="order-history-item">
+	<h2 id="order-history-item">История заказов</h2>
+<p class="ds-specimen__description">Запись о заказе в истории покупателя.</p>
+<div class="shop-preview" data-shop-preview>
+<div class="ds-specimen__row">
+<label class="ds-field"><span>Вариант</span><select class="ds-field__control" data-preview-variant><option value="list">Список заказов</option><option value="detail">Подробности заказа</option></select></label>
+<label class="ds-field"><span>Состояние</span><select class="ds-field__control" data-preview-state><option value="pending">Принят</option><option value="processing">В обработке</option><option value="shipped">В пути</option><option value="delivered">Доставлен</option><option value="cancelled">Отменён</option></select></label>
+</div>
+<div class="shop-preview__body" data-preview-body><article class="card"><strong>Заказ № 1042</strong><time datetime="2026-12-07">7 декабря</time><p>TEMPO Classic 39, 1 шт.</p><strong>21 900 ₽</strong><span class="badge">В пути</span><a href="#order-tracking">Подробнее о заказе</a></article></div>
+<p class="shop-preview__status" role="status" data-preview-message hidden></p>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="order-tracking">
+	<h2 id="order-tracking">Отслеживание заказа</h2>
+<p class="ds-specimen__description">Текущий этап заказа, история изменений и ссылка на отслеживание.</p>
+<div class="shop-preview" data-shop-preview>
+<div class="ds-specimen__row">
+<label class="ds-field"><span>Вариант</span><select class="ds-field__control" data-preview-variant><option value="standalone">Отдельная страница</option><option value="account">В кабинете</option></select></label>
+<label class="ds-field"><span>Состояние</span><select class="ds-field__control" data-preview-state><option value="loading">Загрузка</option><option value="processing">В обработке</option><option value="shipped">В пути</option><option value="delivered">Доставлен</option><option value="cancelled">Отменён</option><option value="unavailable">Недоступно</option></select></label>
+</div>
+<div class="shop-preview__body" data-preview-body><div class="card"><strong>Заказ № 1042</strong><span class="badge">В пути</span><ol><li>Принят</li><li>Собран</li><li>Передан в доставку</li></ol><div class="ds-specimen__row">
+<a href="#order-tracking">Отследить отправление</a>
+<a href="#store-footer">Связаться с поддержкой</a>
+</div></div></div>
+<p class="shop-preview__status" role="status" data-preview-message hidden></p>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="article-card">
+	<h2 id="article-card">Карточка статьи</h2>
+<p class="ds-specimen__description">Анонс редакционного материала на главной или в блоге TEMPO.</p>
+<div class="shop-preview" data-shop-preview>
+<div class="ds-specimen__row">
+<label class="ds-field"><span>Вариант</span><select class="ds-field__control" data-preview-variant><option value="home_feature">На главной</option><option value="blog_index">В блоге</option></select></label>
+<label class="ds-field"><span>Состояние</span><select class="ds-field__control" data-preview-state><option value="default">Обычное</option><option value="hover">Наведение</option><option value="focus">Фокус</option></select></label>
+</div>
+<div class="shop-preview__body" data-preview-body><article class="card"><img class="card__image shop-preview__photo" src="../../assets/img/tempo-watch.jpg" alt="Стальные часы с графитовым циферблатом" width="768" height="512" loading="lazy"><h3>Как подобрать размер часов</h3><p>Диаметр корпуса, ширина ремешка и посадка на запястье.</p><a href="#watch-finder">К подбору часов</a></article></div>
+<p class="shop-preview__status" role="status" data-preview-message hidden></p>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="store-footer">
+	<h2 id="store-footer">Футер магазина</h2>
+<p class="ds-specimen__description">Навигация по каталогу, сервисные ссылки и контакты TEMPO.</p>
+<div class="shop-preview" data-shop-preview>
+<div class="ds-specimen__row">
+<label class="ds-field"><span>Вариант</span><select class="ds-field__control" data-preview-variant><option value="desktop">Для компьютера</option><option value="mobile">Для телефона</option></select></label>
+</div>
+<div class="shop-preview__body" data-preview-body><footer class="shop-preview__bar"><span class="shop-preview__wordmark">TEMPO</span><nav class="nav" aria-label="Ссылки магазина"><a href="#catalog-filters">Каталог</a><a href="#product-faq">Доставка и возврат</a><a href="#article-card">Блог</a><a href="#store-benefits">Контакты</a><a href="#product-faq">Условия покупки</a></nav></footer></div>
+<p class="shop-preview__status" role="status" data-preview-message hidden></p>
+</div>
+</section>
+	</main>
+</div>
+</body>
+</html>

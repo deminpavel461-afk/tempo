@@ -1,0 +1,41 @@
+.ds-layout {
+	display: grid;
+	grid-template-columns: var(--tempo-sidebar) minmax(0, 1fr);
+	min-block-size: 100vh;
+	background: var(--tempo-color-bg);
+	color: var(--tempo-color-text);
+	font: var(--tempo-text-base) / var(--tempo-leading-normal) var(--tempo-font-body);
+	accent-color: var(--tempo-color-accent);
+	caret-color: var(--tempo-color-text);
+
+	@media (width < 900px) {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+.ds-layout__main {
+	min-inline-size: 0;
+	max-inline-size: 78rem;
+	padding: clamp(var(--tempo-space-4), 5vw, var(--tempo-space-20));
+	overflow-wrap: anywhere;
+}
+
+.ds-layout :is(h1, h2, h3, h4) {
+	font-family: var(--tempo-font-heading);
+	font-weight: var(--tempo-weight-bold);
+	line-height: var(--tempo-leading-tight);
+	letter-spacing: var(--tempo-tracking-tight);
+}
+
+.ds-layout h1 { font-size: clamp(var(--tempo-text-2xl), 6vw, var(--tempo-text-4xl)); }
+.ds-layout h2 {
+	font-size: clamp(1.75rem, 4vw, var(--tempo-text-3xl));
+	scroll-margin-block-start: var(--tempo-mobile-bar);
+}
+.ds-layout h3 { font-size: var(--tempo-text-xl); }
+.ds-layout h4 { font-size: var(--tempo-text-lg); }
+
+.ds-layout a { color: var(--tempo-color-accent); }
+.ds-layout ::selection { color: var(--tempo-color-text-inverse); background: var(--tempo-color-accent); }
+.ds-layout :focus-visible { outline-color: var(--tempo-color-accent); }
+.ds-layout [hidden] { display: none; }

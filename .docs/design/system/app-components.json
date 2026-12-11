@@ -1,0 +1,158 @@
+{
+  "store_header": {
+    "description": "Общая шапка витрины TEMPO.",
+    "parts": ["service_bar", "order_tracking_link", "support_link", "wordmark", "catalog_navigation", "catalog_search", "favorites_link", "account_link", "cart_link", "cart_count", "mobile_menu"],
+    "variants": ["desktop", "mobile"],
+    "states": ["default", "menu_open", "search_open", "cart_empty", "cart_with_items"]
+  },
+  "home_hero": {
+    "description": "Первый экран главной с предложением и переходом в каталог.",
+    "parts": ["watch_image", "heading", "summary", "catalog_link", "store_benefits"],
+    "variants": ["desktop", "mobile"],
+    "states": ["default"]
+  },
+  "store_benefits": {
+    "description": "Сведения об оригинальности, доставке, возврате и поддержке на главной и странице товара.",
+    "parts": ["benefit_item", "icon", "title", "detail", "details_link"],
+    "variants": ["homepage", "product", "checkout"],
+    "states": ["default"]
+  },
+  "brand_strip": {
+    "description": "Переходы к брендам из фактического ассортимента.",
+    "parts": ["brand_item", "brand_name", "brand_logo", "brand_link"],
+    "variants": ["brand_logos", "brand_names"],
+    "states": ["default"]
+  },
+  "category_tile": {
+    "description": "Переход к категории часов или аксессуаров на главной и в каталоге.",
+    "parts": ["image", "title", "catalog_link"],
+    "variants": ["watches", "accessories"],
+    "states": ["default", "hover", "focus"]
+  },
+  "collection_feature": {
+    "description": "Фотоподборка с переходом в коллекцию.",
+    "parts": ["image", "title", "summary", "collection_link"],
+    "variants": ["mens_watches", "womens_watches"],
+    "states": ["default"]
+  },
+  "catalog_search": {
+    "description": "Поиск по моделям, брендам и коллекциям.",
+    "parts": ["query", "clear_button", "submit_button", "suggestion_list", "result_message"],
+    "variants": ["header", "catalog"],
+    "states": ["idle", "typing", "loading", "has_results", "empty", "error"]
+  },
+  "catalog_filters": {
+    "description": "Фильтрация и сортировка каталога с видимыми выбранными параметрами.",
+    "parts": ["brand_filter", "collection_filter", "mechanism_filter", "price_range", "applied_filters", "sort_control", "result_count", "apply_button", "reset_button"],
+    "variants": ["sidebar", "mobile_panel"],
+    "states": ["default", "applied", "loading", "empty"]
+  },
+  "product_card": {
+    "description": "Краткое представление товарной позиции в каталоге, подборках и избранном.",
+    "parts": ["image", "product_link", "name", "product_price", "rating", "badge", "availability", "favorite_button", "compare_button", "cart_button"],
+    "variants": ["catalog", "bestseller", "favorite", "recommended"],
+    "states": ["default", "favorited", "selected_for_comparison", "added_to_cart", "out_of_stock", "loading"]
+  },
+  "product_price": {
+    "description": "Цена позиции и сведения о скидке в карточке, корзине и блоке покупки.",
+    "parts": ["current_price", "original_price", "currency", "discount_label"],
+    "variants": ["regular", "discounted"],
+    "states": ["available", "unavailable"]
+  },
+  "product_gallery": {
+    "description": "Галерея часов или аксессуара на странице товара.",
+    "parts": ["main_image", "thumbnails", "previous_button", "next_button", "position_indicator"],
+    "variants": ["single_image", "multiple_images"],
+    "states": ["default", "selected_image", "loading", "image_unavailable"]
+  },
+  "product_purchase": {
+    "description": "Информация для выбора и покупки рядом с галереей товара.",
+    "parts": ["title", "summary", "rating_summary", "product_price", "availability", "cart_button", "favorite_button", "restock_button", "store_benefits"],
+    "variants": ["watch", "accessory"],
+    "states": ["available", "adding", "added", "out_of_stock", "restock_requested", "error"]
+  },
+  "product_specifications": {
+    "description": "Ключевые особенности и технические характеристики товара.",
+    "parts": ["highlights", "specification_group", "property_name", "property_value"],
+    "variants": ["watch", "smart_watch", "accessory"],
+    "states": ["default"]
+  },
+  "product_reviews": {
+    "description": "Сводный рейтинг и отзывы о товаре.",
+    "parts": ["rating_summary", "review_count", "review_item", "author", "date", "rating_value", "review_text", "review_action"],
+    "variants": ["summary", "full_list"],
+    "states": ["loading", "has_reviews", "empty", "error"]
+  },
+  "product_faq": {
+    "description": "Вопросы о конкретном товаре и условиях его покупки.",
+    "parts": ["question", "answer", "disclosure_button"],
+    "variants": ["model_questions", "purchase_questions"],
+    "states": ["collapsed", "expanded"]
+  },
+  "product_recommendations": {
+    "description": "Рекомендации на странице товара.",
+    "parts": ["heading", "product_list", "product_card"],
+    "variants": ["similar_models", "compatible_accessories"],
+    "states": ["loading", "has_items", "empty"]
+  },
+  "restock_request": {
+    "description": "Запрос уведомления о поступлении отсутствующего товара.",
+    "parts": ["product_name", "email_input", "submit_button", "feedback"],
+    "variants": ["inline", "modal"],
+    "states": ["default", "submitting", "confirmed", "error"]
+  },
+  "product_comparison": {
+    "description": "Сравнение выбранных моделей часов по общим параметрам.",
+    "parts": ["selected_models", "model_link", "remove_button", "specification_rows", "difference_control", "product_price", "cart_button"],
+    "variants": ["table", "mobile"],
+    "states": ["empty", "one_model", "comparable", "error"]
+  },
+  "watch_finder": {
+    "description": "Подбор часов под стиль, задачу и бюджет покупателя.",
+    "parts": ["style_choice", "use_case_choice", "budget_choice", "result_list", "reset_button"],
+    "variants": ["questionnaire", "results"],
+    "states": ["default", "partially_answered", "loading", "matches", "no_matches", "error"]
+  },
+  "cart_item": {
+    "description": "Позиция корзины с количеством и суммой.",
+    "parts": ["image", "product_link", "product_price", "quantity_control", "line_total", "availability_note", "remove_button"],
+    "variants": ["watch", "accessory"],
+    "states": ["default", "updating", "unavailable", "error"]
+  },
+  "order_summary": {
+    "description": "Итог корзины и заказа с разбивкой стоимости.",
+    "parts": ["subtotal", "promo_code_field", "discount", "delivery_cost", "free_shipping_message", "total", "primary_action"],
+    "variants": ["cart", "checkout", "confirmation"],
+    "states": ["default", "recalculating", "promo_applied", "invalid_promo", "delivery_unknown"]
+  },
+  "checkout_options": {
+    "description": "Контакты покупателя и выбор способов доставки и оплаты.",
+    "parts": ["contact_fields", "delivery_option", "delivery_address", "payment_option", "payment_feedback", "continue_button"],
+    "variants": ["delivery_selection", "payment_selection"],
+    "states": ["default", "selected", "calculating", "submitting", "payment_pending", "error"]
+  },
+  "order_history_item": {
+    "description": "Запись о заказе в истории покупателя.",
+    "parts": ["order_number", "placed_at", "item_summary", "total", "status", "order_details_link"],
+    "variants": ["list", "detail"],
+    "states": ["pending", "processing", "shipped", "delivered", "cancelled"]
+  },
+  "order_tracking": {
+    "description": "Текущий этап заказа, история изменений и ссылка на отслеживание.",
+    "parts": ["order_number", "current_status", "timeline", "tracking_link", "support_link"],
+    "variants": ["standalone", "account"],
+    "states": ["loading", "processing", "shipped", "delivered", "cancelled", "unavailable"]
+  },
+  "article_card": {
+    "description": "Анонс редакционного материала на главной или в блоге TEMPO.",
+    "parts": ["image", "title", "summary", "article_link"],
+    "variants": ["home_feature", "blog_index"],
+    "states": ["default", "hover", "focus"]
+  },
+  "store_footer": {
+    "description": "Навигация по каталогу, сервисные ссылки и контакты TEMPO.",
+    "parts": ["wordmark", "catalog_links", "service_links", "company_links", "contact_details", "legal_links"],
+    "variants": ["desktop", "mobile"],
+    "states": ["default"]
+  }
+}

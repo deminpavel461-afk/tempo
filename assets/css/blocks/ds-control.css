@@ -1,0 +1,115 @@
+.ds-control {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: var(--tempo-space-2);
+	min-block-size: var(--tempo-control);
+	padding: var(--tempo-space-2) var(--tempo-space-4);
+	border: 1px solid var(--tempo-color-border-strong);
+	border-radius: var(--tempo-radius-button);
+	background: var(--tempo-color-surface);
+	color: var(--tempo-color-text);
+	font: inherit;
+	font-weight: var(--tempo-weight-semibold);
+	cursor: pointer;
+	transition: background-color var(--tempo-transition-normal), color var(--tempo-transition-normal);
+}
+
+.ds-control:hover, .ds-control--hover { background: var(--tempo-color-accent-soft); }
+.ds-control:active, .ds-control--active { background: var(--tempo-color-bg-muted); }
+.ds-control--primary { background: var(--tempo-color-accent); color: var(--tempo-color-text-inverse); border-color: transparent; }
+.ds-control--primary:hover { background: var(--tempo-color-accent-hover); }
+.ds-control--primary:active { background: var(--tempo-color-accent-active); }
+.ds-control--ghost { border-color: transparent; background: transparent; }
+.ds-control--danger { color: var(--tempo-color-danger); }
+.ds-control--link { border-color: transparent; color: var(--tempo-color-accent); text-decoration: underline; background: transparent; }
+.ds-control--small { font-size: var(--tempo-text-sm); padding-inline: var(--tempo-space-3); }
+.ds-control--large { padding: var(--tempo-space-3) var(--tempo-space-6); }
+.ds-control--full-width { inline-size: 100%; }
+.ds-control--icon-only { inline-size: var(--tempo-control); padding: 0; }
+.ds-control--focus { outline: 2px solid var(--tempo-color-accent); outline-offset: 2px; }
+.ds-control:disabled { color: var(--tempo-color-text-muted); background: var(--tempo-color-bg-muted); cursor: not-allowed; }
+.ds-control[aria-busy="true"]::before { content: ""; inline-size: 1em; block-size: 1em; border: 2px solid currentColor; border-inline-end-color: transparent; border-radius: var(--tempo-radius-full); }
+
+.ds-field { display: grid; align-content: start; gap: var(--tempo-space-1); }
+.ds-field__control {
+	inline-size: 100%;
+	min-inline-size: 0;
+	min-block-size: var(--tempo-control);
+	padding: var(--tempo-space-2) var(--tempo-space-3);
+	font: inherit;
+	color: var(--tempo-color-text);
+	background: var(--tempo-color-surface);
+	border: 1px solid var(--tempo-color-border-strong);
+	border-radius: var(--tempo-radius-input);
+	accent-color: var(--tempo-color-accent);
+}
+.ds-field__control::placeholder { color: var(--tempo-color-text-muted); opacity: 1; }
+.ds-field__control[aria-invalid="true"] { border-color: var(--tempo-color-danger); }
+.ds-field__control:disabled { background: var(--tempo-color-bg-muted); }
+.ds-field__control:is([type="checkbox"], [type="radio"]) { inline-size: 1.125rem; min-block-size: 1.125rem; }
+.ds-field__control--toggle { appearance: none; border-radius: var(--tempo-radius-full); }
+.ds-field__control--toggle:checked { background: var(--tempo-color-accent); }
+
+.ds-field__control--toggle[type="checkbox"] {
+	inline-size: var(--tempo-space-10);
+	block-size: var(--tempo-space-6);
+	padding: var(--tempo-space-1);
+}
+
+.ds-field__control--toggle::after {
+	display: block;
+	content: "";
+	inline-size: var(--tempo-space-3);
+	block-size: var(--tempo-space-3);
+	border-radius: var(--tempo-radius-full);
+	background: var(--tempo-color-text);
+}
+
+.ds-field__control--toggle:checked::after {
+	margin-inline-start: auto;
+	background: var(--tempo-color-text-inverse);
+}
+
+.ds-field__control--drop { border-style: dashed; padding: var(--tempo-space-4); }
+.ds-field__control--color { inline-size: var(--tempo-control); }
+.ds-field__control--color::-webkit-color-swatch { border: 0; border-radius: var(--tempo-radius-full); }
+
+.ds-status {
+	display: flex;
+	gap: var(--tempo-space-3);
+	align-items: center;
+	flex-wrap: wrap;
+	padding: var(--tempo-space-3);
+	border-inline-start: 1px solid currentColor;
+	background: var(--tempo-color-surface);
+}
+.ds-status--success { color: var(--tempo-color-success); }
+.ds-status--warning { color: var(--tempo-color-warning); }
+.ds-status--error { color: var(--tempo-color-danger); }
+.ds-status--info { color: var(--tempo-color-info); }
+.ds-status--toast { box-shadow: var(--tempo-shadow-sm); border-radius: var(--tempo-radius-sm); }
+.ds-control[aria-current="page"] { background: var(--tempo-color-accent-soft); color: var(--tempo-color-accent); }
+
+.ds-tabs { display: grid; gap: var(--tempo-space-3); }
+.ds-tabs__tab[aria-selected="true"] { color: var(--tempo-color-accent); border-block-end-color: var(--tempo-color-accent); }
+.ds-tabs--underline .ds-tabs__tab { border-radius: 0; border-width: 0 0 2px; }
+.ds-tabs--pills .ds-tabs__tab[aria-selected="true"] { background: var(--tempo-color-accent-soft); }
+
+.ds-disclosure { border-block-end: 1px solid var(--tempo-color-border); }
+.ds-disclosure summary { min-block-size: var(--tempo-control); padding-block: var(--tempo-space-2); cursor: pointer; }
+.ds-disclosure p { padding-block-end: var(--tempo-space-3); }
+
+.ds-icon { display: inline-block; inline-size: 1em; block-size: 1em; flex: none; vertical-align: middle; }
+.ds-avatar { display: inline-grid; place-items: center; overflow: hidden; border-radius: var(--tempo-radius-full); background: var(--tempo-color-bg-muted); color: var(--tempo-color-text); }
+.ds-tooltip { position: relative; display: inline-flex; }
+.ds-tooltip__bubble { position: absolute; z-index: 1; width: max-content; max-inline-size: 9rem; padding: var(--tempo-space-2); border: 1px solid var(--tempo-color-border); border-radius: var(--tempo-radius-sm); background: var(--tempo-color-surface); visibility: hidden; }
+.ds-tooltip:is(:hover, :focus-within) .ds-tooltip__bubble { visibility: visible; }
+.ds-tooltip__bubble--top { inset-block-end: 100%; }
+.ds-tooltip__bubble--bottom { inset-block-start: 100%; }
+.ds-tooltip__bubble--left { inset-inline-end: 100%; inset-block-start: 100%; }
+.ds-tooltip__bubble--right { inset-inline-start: 100%; inset-block-start: 100%; }
+@media (width < 650px) {
+	.ds-tooltip__bubble--left { inset-inline: 0 auto; }
+	.ds-tooltip__bubble--right { inset-inline: auto 0; }
+}

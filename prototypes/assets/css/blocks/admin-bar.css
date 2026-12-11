@@ -1,0 +1,23 @@
+.admin-bar {
+	border-block-end: 1px solid var(--tempo-color-border);
+	background: var(--tempo-color-surface);
+}
+
+.admin-bar__inner {
+	display: flex;
+	align-items: center;
+	gap: var(--tempo-space-5);
+	padding-block: var(--tempo-space-3);
+
+	& nav { display: flex; align-items: center; gap: var(--tempo-space-4); }
+	& nav a { padding-block: var(--tempo-space-2); }
+	& [aria-current="page"] { text-decoration: underline; text-decoration-color: var(--tempo-color-accent); }
+	& > a:last-child { margin-inline-start: auto; font-size: var(--tempo-text-sm); }
+
+	@media (max-width: 500px) {
+		flex-wrap: wrap;
+		gap: var(--tempo-space-2);
+
+		& nav { order: 1; inline-size: 100%; }
+	}
+}

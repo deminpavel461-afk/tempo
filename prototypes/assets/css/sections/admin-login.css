@@ -1,0 +1,26 @@
+.admin-login {
+	display: grid;
+	place-items: start center;
+	flex: 1;
+	padding: clamp(var(--tempo-space-6), 10vw, var(--tempo-space-20)) var(--tempo-space-3);
+	background: var(--tempo-color-bg-muted);
+}
+
+.admin-login__panel {
+	display: grid;
+	gap: var(--tempo-space-4);
+	inline-size: min(100%, 29rem);
+	padding: clamp(var(--tempo-space-5), 5vw, var(--tempo-space-10));
+	border: 1px solid var(--tempo-color-border);
+	border-radius: var(--tempo-radius-card);
+	background: var(--tempo-color-surface);
+
+	& p { font-size: var(--tempo-text-sm); }
+}
+
+.admin-login__password {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto;
+	align-items: end;
+	gap: var(--tempo-space-1);
+}

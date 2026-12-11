@@ -1,0 +1,83 @@
+{
+  "typography": {
+    "fonts": {
+      "primary": "\"Inter\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "accent": "\"Playfair Display\", Georgia, \"Times New Roman\", serif",
+      "secondary": "system-ui, -apple-system, \"Segoe UI\", sans-serif"
+    },
+    "sizes": {
+      "xs": "0.75rem",
+      "sm": "0.875rem",
+      "base": "1rem",
+      "lg": "1.125rem",
+      "xl": "1.5rem",
+      "2xl": "2rem",
+      "3xl": "2.5rem",
+      "4xl": "4rem"
+    },
+    "weights": { "regular": 400, "medium": 500, "semibold": 600, "bold": 700 },
+    "lineHeights": { "tight": "1.15", "normal": "1.5", "relaxed": "1.65" },
+    "letterSpacing": { "tight": "-0.025em", "normal": "0", "wide": "0.08em" }
+  },
+  "colors": {
+    "light": {
+      "background": { "page": "#FCFAF7", "surface": "#FFFFFF", "muted": "#F2F1EF" },
+      "text": { "primary": "#171717", "secondary": "#48433D", "muted": "#64605A", "inverse": "#FFFFFF" },
+      "accent": { "base": "#8B5726", "hover": "#75451A", "active": "#643812", "soft": "#F3E7D6" },
+      "secondary_accent": { "base": "#6A4E38", "hover": "#503B2B", "soft": "#EEE6DE" },
+      "semantic": { "success": "#2C6A51", "warning": "#805719", "error": "#A63E34", "info": "#325C76" },
+      "border": { "base": "#DED8D0", "strong": "#8A8175", "muted": "#EDE8E0" }
+    },
+    "dark": {
+      "background": { "page": "#161412", "surface": "#211E1A", "muted": "#2B2621" },
+      "text": { "primary": "#F7F1E9", "secondary": "#D5C9BB", "muted": "#B8AC9D", "inverse": "#161412" },
+      "accent": { "base": "#D6A365", "hover": "#E5B57B", "active": "#F1C891", "soft": "#3B2B1D" },
+      "secondary_accent": { "base": "#DDC2A9", "hover": "#EAD3BF", "soft": "#382D25" },
+      "semantic": { "success": "#8CD0AE", "warning": "#F0C17C", "error": "#FF9D91", "info": "#A5CDEC" },
+      "border": { "base": "#4B433A", "strong": "#8D7F70", "muted": "#383129" }
+    },
+    "product": { "sale": "#A63E34", "new": "#2C6A51", "hit": "#8B5726", "outOfStock": "#64605A" }
+  },
+  "spacing": {
+    "0": "0",
+    "1": "0.25rem",
+    "2": "0.5rem",
+    "3": "0.75rem",
+    "4": "1rem",
+    "5": "1.25rem",
+    "6": "1.5rem",
+    "8": "2rem",
+    "10": "2.5rem",
+    "12": "3rem",
+    "16": "4rem",
+    "20": "5rem",
+    "24": "6rem"
+  },
+  "borderRadius": {
+    "none": "0",
+    "sm": "4px",
+    "md": "8px",
+    "lg": "12px",
+    "xl": "16px",
+    "2xl": "24px",
+    "full": "9999px",
+    "button": "9999px",
+    "card": "8px",
+    "badge": "4px",
+    "input": "8px",
+    "image": "8px"
+  },
+  "shadows": {
+    "xs": "0 1px 2px rgb(23 23 23 / 0.08)",
+    "sm": "0 2px 8px rgb(23 23 23 / 0.10)",
+    "md": "0 8px 24px rgb(23 23 23 / 0.12)",
+    "lg": "0 16px 40px rgb(23 23 23 / 0.16)",
+    "xl": "0 24px 64px rgb(23 23 23 / 0.20)",
+    "card": "none"
+  },
+  "transitions": {
+    "fast": "120ms ease-out",
+    "normal": "180ms ease-out",
+    "slow": "240ms ease-out"
+  }
+}

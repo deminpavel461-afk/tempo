@@ -1,0 +1,16 @@
+.hero {
+	display: grid;
+	align-items: center;
+	gap: var(--tempo-space-6);
+	padding-block-end: var(--tempo-space-8);
+}
+
+.hero--product {
+	grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+
+	@media (width < 650px) {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+.hero__copy { display: grid; justify-items: start; gap: var(--tempo-space-4); }

@@ -1,0 +1,47 @@
+.ds-specimen {
+	display: grid;
+	gap: var(--tempo-space-4);
+	padding-block: var(--tempo-space-8);
+	border-block-start: 1px solid var(--tempo-color-border);
+	scroll-margin-block-start: var(--tempo-mobile-bar);
+}
+
+.ds-specimen__grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+	gap: var(--tempo-space-4);
+	align-items: start;
+}
+
+.ds-specimen__grid--palette {
+	padding: var(--tempo-space-4);
+	background: var(--tempo-color-bg);
+	color: var(--tempo-color-text);
+}
+
+.ds-specimen__row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--tempo-space-3);
+}
+
+.ds-specimen__stack { display: grid; gap: var(--tempo-space-3); min-inline-size: 0; }
+.ds-specimen__description, .ds-specimen__label { color: var(--tempo-color-text-muted); }
+.ds-specimen__label { display: block; font-size: var(--tempo-text-sm); }
+.ds-specimen__sample { padding: var(--tempo-space-3); background: var(--tempo-color-surface); border: 1px solid var(--tempo-color-border); }
+.ds-specimen__sample--color { min-block-size: 3.5rem; border-radius: var(--tempo-radius-sm); }
+.ds-specimen__sample--measure { display: block; block-size: var(--tempo-space-3); padding: 0; background: var(--tempo-color-accent); border: 0; }
+.ds-specimen__sample--transition:hover, .ds-specimen__sample--transition:focus-visible { background: var(--tempo-color-accent-soft); }
+.ds-specimen__image { inline-size: 100%; block-size: 100%; object-fit: cover; border-radius: inherit; }
+.ds-specimen__table { overflow-x: auto; }
+.ds-specimen__table table { inline-size: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.ds-specimen__table :is(td, th) { padding: var(--tempo-space-2); border-block-end: 1px solid var(--tempo-color-border); text-align: start; }
+.ds-specimen__divider { display: flex; align-items: center; gap: var(--tempo-space-3); }
+.ds-specimen__divider::before, .ds-specimen__divider::after { content: ""; flex: 1; border-block-start: 1px solid var(--tempo-color-border-strong); }
+.ds-specimen__divider--vertical::before { flex: none; block-size: var(--tempo-control); border-inline-start: 1px solid var(--tempo-color-border-strong); }
+.ds-specimen__divider--vertical::after { content: none; }
+.ds-specimen__skeleton { min-block-size: var(--tempo-space-3); background: var(--tempo-color-bg-muted); border-radius: var(--tempo-radius-sm); }
+.ds-specimen__skeleton--avatar { inline-size: var(--tempo-control); block-size: var(--tempo-control); border-radius: var(--tempo-radius-full); }
+.ds-specimen__skeleton--card { block-size: var(--tempo-space-24); }
+.ds-specimen__skeleton--table-row { block-size: var(--tempo-control); }

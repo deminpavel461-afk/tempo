@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Демонстрационный экран входа администратора TEMPO.">
+	<meta name="robots" content="noindex, nofollow">
+	<link rel="icon" href="../../assets/favicon/favicon.svg" type="image/svg+xml">
+	<title>Вход в админку | TEMPO</title>
+	<link rel="stylesheet" href="../assets/css/main.css">
+	<script type="module" src="../assets/js/main.js"></script>
+</head>
+<body class="store-page store-page--admin">
+	<a class="store-skip" href="#main">К основному содержанию</a>
+	<header class="admin-bar">
+		<div class="store-wrap admin-bar__inner">
+			<a class="store-wordmark" href="../home.html" aria-label="TEMPO, витрина">TEMPO</a>
+			<a class="ds-control ds-control--ghost" href="../home.html">На витрину</a>
+		</div>
+	</header>
+<main class="admin-login" id="main">
+	<div class="admin-login__panel">
+		<h1>Вход в админку</h1>
+		<p class="store-muted" id="demo-login-note">Демо. Используйте адрес <strong>demo@tempo.example</strong> и пароль <strong>tempo-demo</strong>.</p>
+		<form class="store-form" data-demo-login aria-describedby="demo-login-note">
+			<div class="ds-field"><label for="login-email">Электронная почта</label><input class="ds-field__control" id="login-email" name="email" type="email" autocomplete="off" required></div>
+			<div class="admin-login__password">
+				<div class="ds-field"><label for="login-password">Пароль</label><input class="ds-field__control" id="login-password" name="password" type="password" autocomplete="off" aria-describedby="login-error" required></div>
+				<button class="ds-control ds-control--ghost ds-control--small" type="button" data-password-toggle="login-password" aria-pressed="false" aria-label="Показать пароль" hidden>
+					<svg class="store-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 12c5-8 15-8 20 0-5 8-15 8-20 0Z"/><circle cx="12" cy="12" r="3"/></svg>
+				</button>
+			</div>
+			<p class="store-error" role="alert" id="login-error" data-login-error hidden></p>
+			<button class="ds-control ds-control--primary" type="submit">Войти в демо</button>
+		</form>
+	</div>
+</main>
+</body>
+</html>

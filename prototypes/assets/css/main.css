@@ -1,0 +1,33 @@
+/* Базовые токены и общие элементы TEMPO. */
+@import "../../../assets/css/base/fonts.css";
+@import "../../../assets/css/base/vars.css";
+@import "../../../assets/css/base/reset.css";
+@import "../../../assets/css/base/base.css";
+
+/* Контейнеры и блоки прототипов. */
+@import "./layouts/store-wrap.css";
+@import "../../../assets/css/blocks/ds-control.css";
+@import "../../../assets/css/blocks/card.css";
+@import "../../../assets/css/blocks/badge.css";
+@import "./blocks/store-page.css";
+@import "./blocks/store-header.css";
+@import "./blocks/store-footer.css";
+@import "./blocks/store-form.css";
+@import "./blocks/store-benefits.css";
+@import "./blocks/product-card.css";
+@import "./blocks/store-favorite.css";
+@import "./blocks/cart-flight.css";
+@import "./blocks/product-grid.css";
+@import "./blocks/admin-bar.css";
+@import "./blocks/admin-table.css";
+@import "./blocks/order-dialog.css";
+
+/* Компоновка страниц. */
+@import "./sections/home.css";
+@import "./sections/catalog.css";
+@import "./sections/product.css";
+@import "./sections/cart.css";
+@import "./sections/admin-login.css";
+@import "./sections/admin-editor.css";
+
+@import "./utils/store-utils.css";

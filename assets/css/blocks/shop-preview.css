@@ -1,0 +1,60 @@
+.shop-preview {
+	display: grid;
+	gap: var(--tempo-space-3);
+	min-inline-size: 0;
+}
+
+.shop-preview__bar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--tempo-space-3);
+	padding: var(--tempo-space-3);
+	background: var(--tempo-color-bg-muted);
+}
+
+.shop-preview__wordmark {
+	font-family: var(--tempo-font-heading);
+	font-size: var(--tempo-text-xl);
+	font-weight: var(--tempo-weight-bold);
+	letter-spacing: var(--tempo-tracking-wide);
+}
+
+.shop-preview__thumbs { display: flex; flex-wrap: wrap; gap: var(--tempo-space-2); }
+.shop-preview__thumb { inline-size: 4rem; padding: var(--tempo-space-1); border: 1px solid var(--tempo-color-border-strong); border-radius: var(--tempo-radius-sm); }
+.shop-preview__thumb[aria-pressed="true"] { border-color: var(--tempo-color-accent); }
+.shop-preview__thumb img { display: block; inline-size: 100%; }
+.shop-preview__photo--detail { block-size: auto; aspect-ratio: 3 / 2; object-fit: cover; object-position: center 35%; }
+.shop-preview__status { font-weight: var(--tempo-weight-semibold); color: var(--tempo-color-text-secondary); }
+
+.shop-preview[data-variant="mobile"] .shop-preview__body,
+.shop-preview[data-variant="mobile_panel"] .shop-preview__body {
+	max-inline-size: 24rem;
+}
+
+.shop-preview[data-variant="regular"] .card__price :is(del, .badge),
+.shop-preview[data-variant="single_image"] .shop-preview__thumbs,
+.shop-preview[data-variant="single_image"] .shop-preview__thumbs + div {
+	display: none;
+}
+
+.shop-preview__body[aria-busy="true"] {
+	opacity: 0.6;
+}
+
+.shop-preview[data-state="empty"] .shop-preview__body,
+.shop-preview[data-state="no_matches"] .shop-preview__body,
+.shop-preview[data-state="image_unavailable"] .shop-preview__body {
+	display: none;
+}
+
+.shop-preview[data-state="error"] .shop-preview__status {
+	color: var(--tempo-color-danger);
+}
+
+.shop-preview[data-state="favorited"] [aria-label="В избранное"],
+.shop-preview[data-state="selected_for_comparison"] [data-preview-action="selected_for_comparison"] {
+	background: var(--tempo-color-accent-soft);
+	color: var(--tempo-color-accent);
+}

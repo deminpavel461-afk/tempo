@@ -1,0 +1,4 @@
+.store-favorite[aria-pressed="true"] {
+	--store-heart-fill: currentColor;
+	background: var(--tempo-color-accent-soft);
+}

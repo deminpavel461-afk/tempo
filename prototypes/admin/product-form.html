@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Добавление и редактирование товара в демонстрационном каталоге.">
+	<meta name="robots" content="noindex, nofollow">
+	<link rel="icon" href="../../assets/favicon/favicon.svg" type="image/svg+xml">
+	<title>Карточка товара | TEMPO</title>
+	<link rel="stylesheet" href="../assets/css/main.css">
+	<script type="module" src="../assets/js/main.js"></script>
+</head>
+<body class="store-page store-page--admin">
+	<a class="store-skip" href="#main">К основному содержанию</a>
+	<header class="admin-bar">
+		<div class="store-wrap admin-bar__inner">
+			<a class="store-wordmark" href="../home.html" aria-label="TEMPO, витрина">TEMPO</a>
+			<nav aria-label="Управление магазином"><a href="products.html" aria-current="page">Товары</a><a href="orders.html">Заказы</a></nav>
+			<a class="ds-control ds-control--ghost" href="login.html">К экрану входа</a>
+		</div>
+	</header>
+<main class="store-wrap store-content" id="main">
+	<nav class="store-crumbs" aria-label="Хлебные крошки"><a href="products.html">Товары</a><span aria-current="page">Карточка товара</span></nav>
+	<h1 data-edit-title>Карточка товара</h1>
+	<form class="admin-editor" data-product-editor>
+		<div class="admin-editor__body">
+			<fieldset class="store-form"><legend>Основное</legend>
+				<div class="ds-field"><label for="product-name">Название</label><input class="ds-field__control" id="product-name" name="name" type="text" required maxlength="80"></div>
+				<div class="store-form__pair">
+					<div class="ds-field"><label for="product-sku">Артикул</label><input class="ds-field__control" id="product-sku" name="sku" type="text" required maxlength="30" aria-describedby="editor-error"></div>
+					<div class="ds-field"><label for="product-brand">Бренд</label><select class="ds-field__control" id="product-brand" name="brand" required><option value="TEMPO">TEMPO</option><option value="Atelier">Atelier</option><option value="Northline">Northline</option><option value="Meridian">Meridian</option><option value="IWC">IWC</option><option value="Pulse">Pulse</option></select></div>
+				</div>
+				<div class="store-form__pair">
+					<div class="ds-field"><label for="product-category">Категория</label><select class="ds-field__control" id="product-category" name="category" required><option value="mens">Мужские часы</option><option value="womens">Женские часы</option><option value="sport">Спортивные часы</option><option value="luxury">Люксовые часы</option><option value="smart">Умные часы</option><option value="accessories">Аксессуары</option></select></div>
+					<div class="ds-field"><label for="product-collection">Коллекция</label><select class="ds-field__control" id="product-collection" name="collection" required><option value="city">Городская</option><option value="petite">Petite</option><option value="expedition">Expedition</option><option value="ocean">Ocean</option><option value="portugieser">Portugieser</option><option value="active">Active</option><option value="workshop">Workshop</option></select></div>
+				</div>
+				<div class="ds-field"><label for="product-description">Описание</label><textarea class="ds-field__control" id="product-description" name="description" rows="4" required maxlength="600"></textarea></div>
+			</fieldset>
+			<fieldset class="store-form"><legend>Характеристики</legend>
+				<div class="store-form__pair">
+					<div class="ds-field"><label for="product-mechanism">Механизм</label><select class="ds-field__control" id="product-mechanism" name="mechanism"><option value="">Без механизма</option><option value="mechanical">Механический</option><option value="quartz">Кварцевый</option><option value="digital">Электронный</option></select></div>
+					<div class="ds-field"><label for="product-size">Диаметр или ширина, мм</label><input class="ds-field__control" id="product-size" name="size" type="number" min="1" max="100" step="0.1" required></div>
+					<div class="ds-field"><label for="product-material">Материал</label><input class="ds-field__control" id="product-material" name="material" type="text" required maxlength="80"></div>
+					<div class="ds-field"><label for="product-water">Водозащита</label><input class="ds-field__control" id="product-water" name="water" type="text" placeholder="Например, 5 ATM" maxlength="40"></div>
+				</div>
+			</fieldset>
+		</div>
+		<div class="admin-editor__side">
+			<fieldset class="store-form"><legend>Цена и остаток</legend>
+				<div class="ds-field"><label for="product-price">Цена, ₽</label><input class="ds-field__control" id="product-price" name="price" type="number" min="1" max="9999999" required></div>
+				<div class="ds-field"><label for="product-stock">В наличии, шт.</label><input class="ds-field__control" id="product-stock" name="stock" type="number" min="0" max="9999" required></div>
+			</fieldset>
+			<fieldset class="store-form"><legend>Фото товара</legend>
+				<img class="card__image" src="../assets/img/strap.svg" alt="Предпросмотр изображения товара" width="480" height="320" data-photo-preview>
+				<p class="store-muted admin-editor__photo-size" role="status" data-photo-size>Размер изображения — 480 × 320 px.</p>
+				<div class="admin-editor__photo-upload">
+					<label class="sr-only" for="product-photo-file">Файл изображения товара</label>
+					<input id="product-photo-file" type="file" accept="image/jpeg,image/png,image/webp" data-photo-file hidden>
+					<button class="ds-control" type="button" data-photo-choose aria-describedby="product-photo-hint">Добавить изображение</button>
+					<p class="store-muted" id="product-photo-hint">Рекомендуемый размер — 1440 × 960 px (3:2). JPG, PNG или WebP до 10 МБ.</p>
+					<p class="store-error" role="alert" data-photo-error hidden></p>
+				</div>
+				<div class="ds-field"><label for="product-photo">Изображение из демокаталога</label><select class="ds-field__control" id="product-photo" name="photo"><option value="classic">Classic 39</option><option value="atelier">Atelier Petite 30</option><option value="field">Northline Field 40</option><option value="marine">Meridian Diver 42</option><option value="iwc-portugieser">IWC Portugieser Perpetual Calendar</option><option value="pulse">Pulse One</option><option value="strap">Ремешок Workshop</option><option value="" disabled hidden>Загруженное изображение</option></select></div>
+			</fieldset>
+		</div>
+		<div class="admin-editor__actions">
+			<p class="store-error" role="alert" id="editor-error" data-editor-error hidden></p>
+			<button class="ds-control ds-control--primary" type="submit">Сохранить товар</button>
+			<a class="ds-control" href="products.html">Отмена</a>
+		</div>
+	</form>
+</main>
+</body>
+</html>

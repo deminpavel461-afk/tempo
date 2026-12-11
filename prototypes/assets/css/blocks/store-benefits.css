@@ -1,0 +1,22 @@
+.store-benefits {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	padding-block: var(--tempo-space-5);
+	border-block-end: 1px solid var(--tempo-color-border);
+
+	& li {
+		display: flex;
+		align-items: flex-start;
+		gap: var(--tempo-space-3);
+		padding: var(--tempo-space-3);
+	}
+
+	& svg { color: var(--tempo-color-accent); }
+	& p { color: var(--tempo-color-text-muted); font-size: var(--tempo-text-sm); }
+
+	@media (max-width: 768px) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	@media (max-width: 380px) {
+		& li { padding: var(--tempo-space-2) var(--tempo-space-1); gap: var(--tempo-space-2); }
+		& strong { font-size: var(--tempo-text-sm); }
+	}
+}

@@ -1,0 +1,10 @@
+.cart-flight {
+	position: fixed;
+	z-index: 4;
+	inset: 0 auto auto 0;
+	max-inline-size: none;
+	overflow: hidden;
+	pointer-events: none;
+	transform-origin: top left;
+	box-shadow: var(--tempo-shadow-lg);
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Список и статусы заказов демонстрационного магазина TEMPO.">
+	<meta name="robots" content="noindex, nofollow">
+	<link rel="icon" href="../../assets/favicon/favicon.svg" type="image/svg+xml">
+	<title>Заказы | TEMPO</title>
+	<link rel="stylesheet" href="../assets/css/main.css">
+	<script type="module" src="../assets/js/main.js"></script>
+</head>
+<body class="store-page store-page--admin">
+	<a class="store-skip" href="#main">К основному содержанию</a>
+	<header class="admin-bar">
+		<div class="store-wrap admin-bar__inner">
+			<a class="store-wordmark" href="../home.html" aria-label="TEMPO, витрина">TEMPO</a>
+			<nav aria-label="Управление магазином"><a href="products.html">Товары</a><a href="orders.html" aria-current="page">Заказы</a></nav>
+			<a class="ds-control ds-control--ghost" href="login.html">К экрану входа</a>
+		</div>
+	</header>
+<main class="store-wrap store-content" id="main" data-admin-orders>
+	<h1>Заказы</h1>
+	<p class="store-muted">Просмотр состава заказа и изменение статуса.</p>
+	<div class="admin-toolbar">
+		<div class="ds-field"><label for="order-status-filter">Статус заказа</label><select class="ds-field__control" id="order-status-filter" data-order-filter><option value="">Все статусы</option><option value="new">Новый</option><option value="processing">В обработке</option><option value="shipped">Отправлен</option><option value="delivered">Доставлен</option><option value="cancelled">Отменён</option></select></div>
+		<p role="status" data-order-count></p>
+	</div>
+	<div class="admin-table" tabindex="0" role="region" aria-label="Список заказов">
+		<table>
+			<caption class="sr-only">Заказы покупателей и их статусы</caption>
+			<thead><tr><th scope="col">Номер</th><th scope="col">Дата</th><th scope="col">Покупатель</th><th scope="col">Сумма</th><th scope="col">Статус</th><th scope="col">Действие</th></tr></thead>
+			<tbody data-order-rows></tbody>
+		</table>
+	</div>
+	<p class="store-empty" data-order-empty hidden>Заказов с этим статусом нет.</p>
+	<p class="store-success" role="status" data-order-feedback hidden>Статус сохранён.</p>
+	<dialog class="order-dialog" aria-labelledby="order-dialog-title" data-order-dialog>
+		<div class="order-dialog__heading"><h2 id="order-dialog-title" data-dialog-title>Заказ</h2><form method="dialog"><button class="ds-control ds-control--ghost ds-control--icon-only" type="submit" aria-label="Закрыть">×</button></form></div>
+		<dl class="order-dialog__details">
+			<div><dt>Покупатель</dt><dd data-dialog-buyer></dd></div>
+			<div><dt>Доставка</dt><dd data-dialog-delivery></dd></div>
+			<div data-dialog-address-row hidden><dt>Адрес доставки</dt><dd data-dialog-address></dd></div>
+			<div><dt>Оплата</dt><dd data-dialog-payment></dd></div>
+			<div><dt>К оплате</dt><dd data-dialog-total></dd></div>
+		</dl>
+		<h3>Состав заказа</h3>
+		<ul class="order-dialog__items" data-dialog-items></ul>
+		<form class="store-form" data-order-update>
+			<div class="ds-field"><label for="order-new-status">Статус заказа</label><select class="ds-field__control" id="order-new-status" name="status"><option value="new">Новый</option><option value="processing">В обработке</option><option value="shipped">Отправлен</option><option value="delivered">Доставлен</option><option value="cancelled">Отменён</option></select></div>
+			<button class="ds-control ds-control--primary" type="submit">Сохранить статус</button>
+		</form>
+	</dialog>
+</main>
+<template data-order-row>
+	<tr><th scope="row" data-order-id></th><td data-order-date></td><td data-order-buyer></td><td data-order-total></td><td><span class="admin-table__status" data-order-status></span></td><td><button class="ds-control ds-control--small" type="button" data-order-open>Открыть</button></td></tr>
+</template>
+</body>
+</html>

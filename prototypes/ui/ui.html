@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Токены — дизайн-система TEMPO</title>
+	<link rel="stylesheet" href="../../assets/css/main.css">
+	<link rel="icon" href="../../assets/favicon/favicon.svg" type="image/svg+xml">
+	<script type="module" src="../../assets/js/main.js"></script>
+</head>
+<body>
+<div class="ds-layout">
+	<aside class="ds-layout__sidebar ds-sidebar" id="ds-sidebar" data-ds-sidebar>
+		<a class="ds-sidebar__title" href="ui.html">TEMPO <span class="sr-only">— дизайн-система</span></a>
+		<button class="ds-control ds-sidebar__toggle" type="button" data-ds-toggle aria-expanded="false" aria-controls="ds-sidebar-panel">Разделы</button>
+		<div class="ds-sidebar__panel" id="ds-sidebar-panel">
+			<nav class="ds-sidebar__group" aria-label="Страницы дизайн-системы">
+				<a class="ds-sidebar__link ds-sidebar__link--active" href="ui.html" aria-current="page">Токены</a>
+				<a class="ds-sidebar__link" href="general.html">Общие элементы</a>
+				<a class="ds-sidebar__link" href="app-components.html">Компоненты магазина</a>
+			</nav>
+			<nav class="ds-sidebar__group" aria-label="Разделы страницы">
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#colors" data-ds-anchor>Цвета</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#typography" data-ds-anchor>Типографика</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#spacing" data-ds-anchor>Отступы</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#radii" data-ds-anchor>Радиусы</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#shadows" data-ds-anchor>Тени</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#transitions" data-ds-anchor>Переходы</a>
+			</nav>
+		</div>
+	</aside>
+	<main class="ds-layout__main">
+		<header class="hero hero--product">
+			<div class="hero__copy">
+				<h1>Токены</h1>
+				<p class="ds-specimen__description">Палитра, типографика и размеры для витрины часов TEMPO.</p>
+				<button class="ds-control " type="button" data-tempo-theme aria-pressed="false">Тёмная тема</button>
+			</div>
+			<img class="card__image " src="../../assets/img/tempo-watch.jpg" alt="Стальные часы с графитовым циферблатом" width="768" height="512" loading="lazy">
+		</header>
+		<section class="ds-specimen" aria-labelledby="colors">
+	<h2 id="colors">Цвета</h2>
+<h3>Светлая тема</h3>
+<div class="ds-specimen__grid ds-specimen__grid--palette ds-theme-light">
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--light-background-page ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>light.background.page</code><br>#FCFAF7</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--light-background-surface ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>light.background.surface</code><br>#FFFFFF</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--light-background-muted ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>light.background.muted</code><br>#F2F1EF</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--light-text-primary ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>light.text.primary</code><br>#171717</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--light-text-secondary ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>light.text.secondary</code><br>#48433D</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--light-text-muted ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>light.text.muted</code><br>#64605A</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--light-text-inverse ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>light.text.inverse</code><br>#FFFFFF</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--light-accent-base ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>light.accent.base</code><br>#8B5726</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--light-accent-hover ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>light.accent.hover</code><br>#75451A</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--light-accent-active ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>light.accent.active</code><br>#643812</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--light-accent-soft ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>light.accent.soft</code><br>#F3E7D6</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--light-secondary-accent-base ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>light.secondary_accent.base</code><br>#6A4E38</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--light-secondary-accent-hover ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>light.secondary_accent.hover</code><br>#503B2B</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--light-secondary-accent-soft ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>light.secondary_accent.soft</code><br>#EEE6DE</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--light-semantic-success ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>light.semantic.success</code><br>#2C6A51</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--light-semantic-warning ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>light.semantic.warning</code><br>#805719</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--light-semantic-error ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>light.semantic.error</code><br>#A63E34</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--light-semantic-info ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>light.semantic.info</code><br>#325C76</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--light-border-base ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>light.border.base</code><br>#DED8D0</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--light-border-strong ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>light.border.strong</code><br>#8A8175</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--light-border-muted ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>light.border.muted</code><br>#EDE8E0</figcaption>
+</figure>
+</div>
+<h3>Тёмная тема</h3>
+<div class="ds-specimen__grid ds-specimen__grid--palette dark-mode">
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--dark-background-page ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>dark.background.page</code><br>#161412</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--dark-background-surface ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>dark.background.surface</code><br>#211E1A</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--dark-background-muted ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>dark.background.muted</code><br>#2B2621</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--dark-text-primary ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>dark.text.primary</code><br>#F7F1E9</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--dark-text-secondary ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>dark.text.secondary</code><br>#D5C9BB</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--dark-text-muted ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>dark.text.muted</code><br>#B8AC9D</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--dark-text-inverse ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>dark.text.inverse</code><br>#161412</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--dark-accent-base ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>dark.accent.base</code><br>#D6A365</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--dark-accent-hover ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>dark.accent.hover</code><br>#E5B57B</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--dark-accent-active ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>dark.accent.active</code><br>#F1C891</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--dark-accent-soft ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>dark.accent.soft</code><br>#3B2B1D</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--dark-secondary-accent-base ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>dark.secondary_accent.base</code><br>#DDC2A9</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--dark-secondary-accent-hover ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>dark.secondary_accent.hover</code><br>#EAD3BF</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--dark-secondary-accent-soft ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>dark.secondary_accent.soft</code><br>#382D25</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--dark-semantic-success ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>dark.semantic.success</code><br>#8CD0AE</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--dark-semantic-warning ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>dark.semantic.warning</code><br>#F0C17C</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--dark-semantic-error ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>dark.semantic.error</code><br>#FF9D91</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--dark-semantic-info ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>dark.semantic.info</code><br>#A5CDEC</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--dark-border-base ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>dark.border.base</code><br>#4B433A</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--dark-border-strong ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>dark.border.strong</code><br>#8D7F70</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--dark-border-muted ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>dark.border.muted</code><br>#383129</figcaption>
+</figure>
+</div>
+<h3>Товарные статусы</h3>
+<div class="ds-specimen__grid">
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--product-sale ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>product.sale</code><br>#A63E34</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--product-new ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>product.new</code><br>#2C6A51</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--product-hit ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>product.hit</code><br>#8B5726</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--product-out-of-stock ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>product.outOfStock</code><br>#64605A</figcaption>
+</figure>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="typography">
+	<h2 id="typography">Типографика</h2>
+<h3>Гарнитуры</h3>
+<div class="ds-specimen__grid">
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--fonts-primary ">TEMPO</div>
+<figcaption class="ds-specimen__label"><code>fonts.primary</code><br>&quot;Inter&quot;, system-ui, -apple-system, &quot;Segoe UI&quot;, sans-serif</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--fonts-accent ">TEMPO</div>
+<figcaption class="ds-specimen__label"><code>fonts.accent</code><br>&quot;Playfair Display&quot;, Georgia, &quot;Times New Roman&quot;, serif</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--fonts-secondary ">TEMPO</div>
+<figcaption class="ds-specimen__label"><code>fonts.secondary</code><br>system-ui, -apple-system, &quot;Segoe UI&quot;, sans-serif</figcaption>
+</figure>
+</div>
+<h3>Размеры</h3>
+<div class="ds-specimen__grid">
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--sizes-xs ">TEMPO</div>
+<figcaption class="ds-specimen__label"><code>sizes.xs</code><br>0.75rem</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--sizes-sm ">TEMPO</div>
+<figcaption class="ds-specimen__label"><code>sizes.sm</code><br>0.875rem</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--sizes-base ">TEMPO</div>
+<figcaption class="ds-specimen__label"><code>sizes.base</code><br>1rem</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--sizes-lg ">TEMPO</div>
+<figcaption class="ds-specimen__label"><code>sizes.lg</code><br>1.125rem</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--sizes-xl ">TEMPO</div>
+<figcaption class="ds-specimen__label"><code>sizes.xl</code><br>1.5rem</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--sizes-2xl ">TEMPO</div>
+<figcaption class="ds-specimen__label"><code>sizes.2xl</code><br>2rem</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--sizes-3xl ">TEMPO</div>
+<figcaption class="ds-specimen__label"><code>sizes.3xl</code><br>2.5rem</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--sizes-4xl ">TEMPO</div>
+<figcaption class="ds-specimen__label"><code>sizes.4xl</code><br>4rem</figcaption>
+</figure>
+</div>
+<h3>Насыщенность</h3>
+<div class="ds-specimen__grid">
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--weights-regular ">TEMPO</div>
+<figcaption class="ds-specimen__label"><code>weights.regular</code><br>400</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--weights-medium ">TEMPO</div>
+<figcaption class="ds-specimen__label"><code>weights.medium</code><br>500</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--weights-semibold ">TEMPO</div>
+<figcaption class="ds-specimen__label"><code>weights.semibold</code><br>600</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--weights-bold ">TEMPO</div>
+<figcaption class="ds-specimen__label"><code>weights.bold</code><br>700</figcaption>
+</figure>
+</div>
+<h3>Межстрочный интервал</h3>
+<div class="ds-specimen__grid">
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--line-heights-tight ">Время в деталях<br>Выбор на каждый день</div>
+<figcaption class="ds-specimen__label"><code>lineHeights.tight</code><br>1.15</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--line-heights-normal ">Время в деталях<br>Выбор на каждый день</div>
+<figcaption class="ds-specimen__label"><code>lineHeights.normal</code><br>1.5</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--line-heights-relaxed ">Время в деталях<br>Выбор на каждый день</div>
+<figcaption class="ds-specimen__label"><code>lineHeights.relaxed</code><br>1.65</figcaption>
+</figure>
+</div>
+<h3>Межбуквенный интервал</h3>
+<div class="ds-specimen__grid">
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--letter-spacing-tight ">TEMPO</div>
+<figcaption class="ds-specimen__label"><code>letterSpacing.tight</code><br>-0.025em</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--letter-spacing-normal ">TEMPO</div>
+<figcaption class="ds-specimen__label"><code>letterSpacing.normal</code><br>0</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--letter-spacing-wide ">TEMPO</div>
+<figcaption class="ds-specimen__label"><code>letterSpacing.wide</code><br>0.08em</figcaption>
+</figure>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="spacing">
+	<h2 id="spacing">Отступы</h2>
+<div class="ds-specimen__grid">
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--spacing-0 ds-specimen__sample--measure" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>spacing.0</code><br>0</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--spacing-1 ds-specimen__sample--measure" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>spacing.1</code><br>0.25rem</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--spacing-2 ds-specimen__sample--measure" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>spacing.2</code><br>0.5rem</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--spacing-3 ds-specimen__sample--measure" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>spacing.3</code><br>0.75rem</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--spacing-4 ds-specimen__sample--measure" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>spacing.4</code><br>1rem</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--spacing-5 ds-specimen__sample--measure" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>spacing.5</code><br>1.25rem</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--spacing-6 ds-specimen__sample--measure" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>spacing.6</code><br>1.5rem</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--spacing-8 ds-specimen__sample--measure" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>spacing.8</code><br>2rem</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--spacing-10 ds-specimen__sample--measure" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>spacing.10</code><br>2.5rem</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--spacing-12 ds-specimen__sample--measure" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>spacing.12</code><br>3rem</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--spacing-16 ds-specimen__sample--measure" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>spacing.16</code><br>4rem</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--spacing-20 ds-specimen__sample--measure" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>spacing.20</code><br>5rem</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--spacing-24 ds-specimen__sample--measure" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>spacing.24</code><br>6rem</figcaption>
+</figure>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="radii">
+	<h2 id="radii">Радиусы</h2>
+<div class="ds-specimen__grid">
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--border-radius-none ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>borderRadius.none</code><br>0</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--border-radius-sm ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>borderRadius.sm</code><br>4px</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--border-radius-md ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>borderRadius.md</code><br>8px</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--border-radius-lg ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>borderRadius.lg</code><br>12px</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--border-radius-xl ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>borderRadius.xl</code><br>16px</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--border-radius-2xl ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>borderRadius.2xl</code><br>24px</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--border-radius-full ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>borderRadius.full</code><br>9999px</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--border-radius-button ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>borderRadius.button</code><br>9999px</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--border-radius-card ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>borderRadius.card</code><br>8px</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--border-radius-badge ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>borderRadius.badge</code><br>4px</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--border-radius-input ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>borderRadius.input</code><br>8px</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--border-radius-image ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>borderRadius.image</code><br>8px</figcaption>
+</figure>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="shadows">
+	<h2 id="shadows">Тени</h2>
+<div class="ds-specimen__grid">
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--shadows-xs ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>shadows.xs</code><br>0 1px 2px rgb(23 23 23 / 0.08)</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--shadows-sm ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>shadows.sm</code><br>0 2px 8px rgb(23 23 23 / 0.10)</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--shadows-md ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>shadows.md</code><br>0 8px 24px rgb(23 23 23 / 0.12)</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--shadows-lg ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>shadows.lg</code><br>0 16px 40px rgb(23 23 23 / 0.16)</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--shadows-xl ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>shadows.xl</code><br>0 24px 64px rgb(23 23 23 / 0.20)</figcaption>
+</figure>
+<figure class="ds-specimen__stack">
+<div class="ds-specimen__sample ds-token--shadows-card ds-specimen__sample--color" aria-hidden="true"></div>
+<figcaption class="ds-specimen__label"><code>shadows.card</code><br>none</figcaption>
+</figure>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="transitions">
+	<h2 id="transitions">Переходы</h2>
+<div class="ds-specimen__grid">
+<figure class="ds-specimen__stack"><button class="ds-control ds-specimen__sample--transition ds-token--transitions-fast" type="button" >Наведи или сфокусируй</button><figcaption class="ds-specimen__label"><code>transitions.fast</code><br>120ms ease-out</figcaption></figure>
+<figure class="ds-specimen__stack"><button class="ds-control ds-specimen__sample--transition ds-token--transitions-normal" type="button" >Наведи или сфокусируй</button><figcaption class="ds-specimen__label"><code>transitions.normal</code><br>180ms ease-out</figcaption></figure>
+<figure class="ds-specimen__stack"><button class="ds-control ds-specimen__sample--transition ds-token--transitions-slow" type="button" >Наведи или сфокусируй</button><figcaption class="ds-specimen__label"><code>transitions.slow</code><br>240ms ease-out</figcaption></figure>
+</div>
+</section>
+	</main>
+</div>
+</body>
+</html>

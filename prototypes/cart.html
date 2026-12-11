@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Товары, сумма и выбор способа доставки в TEMPO.">
+	<meta name="robots" content="noindex, nofollow">
+	<link rel="icon" href="../assets/favicon/favicon.svg" type="image/svg+xml">
+	<title>Корзина и оформление заказа | TEMPO</title>
+	<link rel="stylesheet" href="assets/css/main.css">
+	<script type="module" src="assets/js/main.js"></script>
+</head>
+<body class="store-page">
+	<a class="store-skip" href="#main">К основному содержанию</a>
+<header class="store-header">
+	<div class="store-header__service">
+		<div class="store-wrap store-header__service-inner">
+			<div class="store-header__offer"><svg class="store-header__icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/img/icons/store.svg#truck"></use></svg><span>Бесплатная доставка от 15 000 ₽</span><a class="store-header__service-link" href="product.html?id=classic#purchase-faq">Условия доставки</a></div>
+			<a class="store-header__support" href="#support"><svg class="store-header__icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/img/icons/store.svg#headset"></use></svg><span>Поддержка</span></a>
+		</div>
+	</div>
+	<div class="store-wrap store-header__main">
+		<a class="store-wordmark store-header__brand" href="home.html" aria-label="TEMPO, главная"><svg class="store-header__icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/img/icons/store.svg#tempo"></use></svg><span>TEMPO</span></a>
+		<nav class="store-header__nav" aria-label="Основная навигация">
+			<a href="home.html">Главная</a>
+			<a href="catalog.html">Каталог</a>
+			<a href="home.html#collections">Коллекции</a>
+		</nav>
+		<form class="store-header__search" action="catalog.html" role="search">
+			<button class="store-header__icon-link" type="submit" aria-label="Найти"><svg class="store-header__icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/img/icons/store.svg#search"></use></svg></button>
+			<label class="sr-only" for="store-search">Поиск по каталогу</label>
+			<input class="store-header__query" id="store-search" name="q" type="search" placeholder="Модель или бренд" required>
+		</form>
+		<div class="store-header__actions">
+			<a class="store-header__icon-link store-header__favorite" href="catalog.html?favorites=1" aria-label="Избранное" data-favorites-link><svg class="store-header__icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/img/icons/store.svg#heart"></use></svg><span class="store-header__count" aria-hidden="true" data-favorites-count hidden>0</span></a>
+			<a class="store-header__icon-link store-header__cart" href="cart.html" aria-label="Корзина, товаров: 0" data-cart-link><svg class="store-header__icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/img/icons/store.svg#bag"></use></svg><span class="store-header__count" aria-hidden="true" data-cart-count>0</span></a>
+		</div>
+		<details class="store-header__menu">
+			<summary class="store-header__icon-link" aria-label="Меню"><svg class="store-header__icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/img/icons/store.svg#menu"></use></svg></summary>
+			<nav aria-label="Мобильная навигация">
+				<a href="home.html">Главная</a>
+				<a href="catalog.html">Каталог</a>
+				<a href="home.html#collections">Коллекции</a>
+				<a href="catalog.html?favorites=1">Избранное</a>
+				<a href="product.html?id=classic#purchase-faq">Доставка</a>
+				<a href="#support">Поддержка</a>
+			</nav>
+		</details>
+	</div>
+</header>
+<main class="store-wrap store-content" id="main" data-cart>
+	<nav class="store-crumbs" aria-label="Хлебные крошки"><a href="home.html">Главная</a><a href="catalog.html">Каталог</a><span aria-current="page">Корзина</span></nav>
+	<h1>Корзина</h1>
+	<div class="store-empty" data-cart-empty hidden><h2>Корзина пока пуста</h2><p>Найдите часы или ремешок в каталоге.</p><a class="ds-control ds-control--primary" href="catalog.html">Смотреть каталог</a></div>
+	<section class="store-empty" data-order-confirmed hidden aria-labelledby="confirmation-title">
+		<h2 id="confirmation-title" tabindex="-1">Демозаказ оформлен</h2><p data-confirmation-copy></p><a class="ds-control ds-control--primary" href="catalog.html">Вернуться в каталог</a>
+	</section>
+	<div class="basket-layout" data-cart-content hidden>
+		<div class="basket-layout__main">
+			<section aria-labelledby="cart-items-title">
+				<h2 id="cart-items-title" class="sr-only">Товары в корзине</h2>
+				<ul class="basket-items" data-cart-lines></ul>
+			</section>
+			<aside class="order-summary" aria-labelledby="summary-title">
+				<h2 id="summary-title">Итого</h2>
+				<dl class="order-summary__values" aria-live="polite"><div><dt>Товары</dt><dd data-cart-subtotal>0 ₽</dd></div><div><dt>Доставка</dt><dd data-cart-delivery>0 ₽</dd></div><div><dt>К оплате</dt><dd data-cart-total>0 ₽</dd></div></dl>
+				<p data-shipping-note></p>
+				<a class="ds-control ds-control--primary ds-control--full-width" href="#checkout">К оформлению</a>
+			</aside>
+			<section class="checkout" id="checkout" aria-labelledby="checkout-title">
+				<h2 id="checkout-title">Оформление заказа</h2>
+				<form class="store-form" id="checkout-form" data-checkout>
+					<p class="store-muted">Заполните демонстрационными данными.</p>
+					<fieldset><legend>Контакты</legend><div class="store-form__pair">
+						<div class="ds-field"><label for="buyer-name">Имя</label><input class="ds-field__control" id="buyer-name" type="text" name="buyer" autocomplete="name" required maxlength="80"></div>
+						<div class="ds-field"><label for="buyer-phone">Телефон</label><input class="ds-field__control" id="buyer-phone" type="tel" name="phone" autocomplete="tel" required></div>
+					</div>
+					<div class="ds-field"><label for="buyer-email">Электронная почта</label><input class="ds-field__control" id="buyer-email" type="email" name="email" autocomplete="email" required></div>
+					</fieldset>
+					<fieldset><legend>Доставка</legend>
+						<div class="store-form__choices"><label for="courier"><input id="courier" type="radio" name="delivery" value="courier" checked> Курьер</label><label for="pickup"><input id="pickup" type="radio" name="delivery" value="pickup"> Самовывоз</label></div>
+						<div data-courier-address><div class="ds-field"><label for="buyer-address">Адрес доставки</label><input class="ds-field__control" id="buyer-address" type="text" name="address" autocomplete="street-address" required></div></div>
+						<p class="store-muted" data-pickup-address hidden>Самовывоз из магазина TEMPO. Адрес уточнит менеджер.</p>
+					</fieldset>
+					<fieldset><legend>Оплата</legend>
+						<div class="store-form__choices"><label for="payment-card"><input id="payment-card" type="radio" name="payment" value="card" checked> Картой при получении</label><label for="payment-cash"><input id="payment-cash" type="radio" name="payment" value="cash"> Наличными при получении</label></div>
+					</fieldset>
+					<button class="ds-control ds-control--primary" type="submit">Оформить демозаказ</button>
+				</form>
+			</section>
+		</div>
+	</div>
+</main>
+<template data-cart-line>
+	<li class="basket-items__line">
+		<a href="product.html" data-line-image-link><img class="card__image" alt="" width="480" height="320"></a>
+		<div class="basket-items__description"><a class="store-link" href="product.html" data-line-name></a><p class="store-muted" data-line-unit></p><button class="ds-control ds-control--link ds-control--small" type="button" data-line-remove>Удалить</button></div>
+		<div class="basket-items__quantity"><button class="ds-control ds-control--icon-only" type="button" data-line-step="-1" aria-label="Уменьшить количество">−</button><span data-line-quantity></span><button class="ds-control ds-control--icon-only" type="button" data-line-step="1" aria-label="Увеличить количество">+</button></div>
+		<strong class="basket-items__total" data-line-total></strong>
+	</li>
+</template>
+<footer class="store-footer" id="support">
+	<div class="store-wrap store-footer__grid">
+		<div><a class="store-wordmark" href="home.html">TEMPO</a><p>Наручные часы и аксессуары</p></div>
+		<nav aria-label="Каталог в подвале"><strong>Каталог</strong><a href="catalog.html?category=mens">Мужские часы</a><a href="catalog.html?category=womens">Женские часы</a><a href="catalog.html?category=accessories">Аксессуары</a></nav>
+		<div><strong>Поддержка</strong><p>Подбор модели, доставка и гарантия</p><a href="mailto:hello@tempo.example">hello@tempo.example</a></div>
+	</div>
+</footer>
+</body>
+</html>

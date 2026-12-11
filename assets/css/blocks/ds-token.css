@@ -1,0 +1,102 @@
+/* Связь демонстрационных образцов с токенами TEMPO. */
+.ds-token--light-background-page { background-color: var(--tempo-color-bg); }
+.ds-token--light-background-surface { background-color: var(--tempo-color-surface); }
+.ds-token--light-background-muted { background-color: var(--tempo-color-bg-muted); }
+.ds-token--light-text-primary { background-color: var(--tempo-color-text); }
+.ds-token--light-text-secondary { background-color: var(--tempo-color-text-secondary); }
+.ds-token--light-text-muted { background-color: var(--tempo-color-text-muted); }
+.ds-token--light-text-inverse { background-color: var(--tempo-color-text-inverse); }
+.ds-token--light-accent-base { background-color: var(--tempo-color-accent); }
+.ds-token--light-accent-hover { background-color: var(--tempo-color-accent-hover); }
+.ds-token--light-accent-active { background-color: var(--tempo-color-accent-active); }
+.ds-token--light-accent-soft { background-color: var(--tempo-color-accent-soft); }
+.ds-token--light-secondary-accent-base { background-color: var(--tempo-color-secondary); }
+.ds-token--light-secondary-accent-hover { background-color: var(--tempo-color-secondary-accent-hover); }
+.ds-token--light-secondary-accent-soft { background-color: var(--tempo-color-secondary-accent-soft); }
+.ds-token--light-semantic-success { background-color: var(--tempo-color-success); }
+.ds-token--light-semantic-warning { background-color: var(--tempo-color-warning); }
+.ds-token--light-semantic-error { background-color: var(--tempo-color-danger); }
+.ds-token--light-semantic-info { background-color: var(--tempo-color-info); }
+.ds-token--light-border-base { background-color: var(--tempo-color-border); }
+.ds-token--light-border-strong { background-color: var(--tempo-color-border-strong); }
+.ds-token--light-border-muted { background-color: var(--tempo-color-border-muted); }
+.ds-token--dark-background-page { background-color: var(--tempo-color-bg); }
+.ds-token--dark-background-surface { background-color: var(--tempo-color-surface); }
+.ds-token--dark-background-muted { background-color: var(--tempo-color-bg-muted); }
+.ds-token--dark-text-primary { background-color: var(--tempo-color-text); }
+.ds-token--dark-text-secondary { background-color: var(--tempo-color-text-secondary); }
+.ds-token--dark-text-muted { background-color: var(--tempo-color-text-muted); }
+.ds-token--dark-text-inverse { background-color: var(--tempo-color-text-inverse); }
+.ds-token--dark-accent-base { background-color: var(--tempo-color-accent); }
+.ds-token--dark-accent-hover { background-color: var(--tempo-color-accent-hover); }
+.ds-token--dark-accent-active { background-color: var(--tempo-color-accent-active); }
+.ds-token--dark-accent-soft { background-color: var(--tempo-color-accent-soft); }
+.ds-token--dark-secondary-accent-base { background-color: var(--tempo-color-secondary); }
+.ds-token--dark-secondary-accent-hover { background-color: var(--tempo-color-secondary-accent-hover); }
+.ds-token--dark-secondary-accent-soft { background-color: var(--tempo-color-secondary-accent-soft); }
+.ds-token--dark-semantic-success { background-color: var(--tempo-color-success); }
+.ds-token--dark-semantic-warning { background-color: var(--tempo-color-warning); }
+.ds-token--dark-semantic-error { background-color: var(--tempo-color-danger); }
+.ds-token--dark-semantic-info { background-color: var(--tempo-color-info); }
+.ds-token--dark-border-base { background-color: var(--tempo-color-border); }
+.ds-token--dark-border-strong { background-color: var(--tempo-color-border-strong); }
+.ds-token--dark-border-muted { background-color: var(--tempo-color-border-muted); }
+.ds-token--product-sale { background-color: var(--tempo-product-sale); }
+.ds-token--product-new { background-color: var(--tempo-product-new); }
+.ds-token--product-hit { background-color: var(--tempo-product-hit); }
+.ds-token--product-out-of-stock { background-color: var(--tempo-product-out-of-stock); }
+.ds-token--fonts-primary { font-family: var(--tempo-font-primary); }
+.ds-token--fonts-accent { font-family: var(--tempo-font-accent); }
+.ds-token--fonts-secondary { font-family: var(--tempo-font-secondary); }
+.ds-token--sizes-xs { font-size: var(--tempo-text-xs); }
+.ds-token--sizes-sm { font-size: var(--tempo-text-sm); }
+.ds-token--sizes-base { font-size: var(--tempo-text-base); }
+.ds-token--sizes-lg { font-size: var(--tempo-text-lg); }
+.ds-token--sizes-xl { font-size: var(--tempo-text-xl); }
+.ds-token--sizes-2xl { font-size: var(--tempo-text-2xl); }
+.ds-token--sizes-3xl { font-size: var(--tempo-text-3xl); }
+.ds-token--sizes-4xl { font-size: var(--tempo-text-4xl); }
+.ds-token--weights-regular { font-weight: var(--tempo-weight-regular); }
+.ds-token--weights-medium { font-weight: var(--tempo-weight-medium); }
+.ds-token--weights-semibold { font-weight: var(--tempo-weight-semibold); }
+.ds-token--weights-bold { font-weight: var(--tempo-weight-bold); }
+.ds-token--line-heights-tight { line-height: var(--tempo-leading-tight); }
+.ds-token--line-heights-normal { line-height: var(--tempo-leading-normal); }
+.ds-token--line-heights-relaxed { line-height: var(--tempo-leading-relaxed); }
+.ds-token--letter-spacing-tight { letter-spacing: var(--tempo-tracking-tight); }
+.ds-token--letter-spacing-normal { letter-spacing: var(--tempo-tracking-normal); }
+.ds-token--letter-spacing-wide { letter-spacing: var(--tempo-tracking-wide); }
+.ds-token--spacing-0 { inline-size: min(100%, var(--tempo-space-0)); }
+.ds-token--spacing-1 { inline-size: min(100%, var(--tempo-space-1)); }
+.ds-token--spacing-2 { inline-size: min(100%, var(--tempo-space-2)); }
+.ds-token--spacing-3 { inline-size: min(100%, var(--tempo-space-3)); }
+.ds-token--spacing-4 { inline-size: min(100%, var(--tempo-space-4)); }
+.ds-token--spacing-5 { inline-size: min(100%, var(--tempo-space-5)); }
+.ds-token--spacing-6 { inline-size: min(100%, var(--tempo-space-6)); }
+.ds-token--spacing-8 { inline-size: min(100%, var(--tempo-space-8)); }
+.ds-token--spacing-10 { inline-size: min(100%, var(--tempo-space-10)); }
+.ds-token--spacing-12 { inline-size: min(100%, var(--tempo-space-12)); }
+.ds-token--spacing-16 { inline-size: min(100%, var(--tempo-space-16)); }
+.ds-token--spacing-20 { inline-size: min(100%, var(--tempo-space-20)); }
+.ds-token--spacing-24 { inline-size: min(100%, var(--tempo-space-24)); }
+.ds-token--border-radius-none { border-radius: var(--tempo-radius-none); }
+.ds-token--border-radius-sm { border-radius: var(--tempo-radius-sm); }
+.ds-token--border-radius-md { border-radius: var(--tempo-radius-md); }
+.ds-token--border-radius-lg { border-radius: var(--tempo-radius-lg); }
+.ds-token--border-radius-xl { border-radius: var(--tempo-radius-xl); }
+.ds-token--border-radius-2xl { border-radius: var(--tempo-radius-2xl); }
+.ds-token--border-radius-full { border-radius: var(--tempo-radius-full); }
+.ds-token--border-radius-button { border-radius: var(--tempo-radius-button); }
+.ds-token--border-radius-card { border-radius: var(--tempo-radius-card); }
+.ds-token--border-radius-badge { border-radius: var(--tempo-radius-badge); }
+.ds-token--border-radius-input { border-radius: var(--tempo-radius-input); }
+.ds-token--border-radius-image { border-radius: var(--tempo-radius-image); }
+.ds-token--shadows-xs { box-shadow: var(--tempo-shadow-xs); }
+.ds-token--shadows-sm { box-shadow: var(--tempo-shadow-sm); }
+.ds-token--shadows-md { box-shadow: var(--tempo-shadow-md); }
+.ds-token--shadows-lg { box-shadow: var(--tempo-shadow-lg); }
+.ds-token--shadows-xl { box-shadow: var(--tempo-shadow-xl); }
+.ds-token--shadows-card { box-shadow: var(--tempo-shadow-card); }
+.ds-token--transitions-fast { transition: background-color var(--tempo-transition-fast); }
+.ds-token--transitions-normal { transition: background-color var(--tempo-transition-normal); }
+.ds-token--transitions-slow { transition: background-color var(--tempo-transition-slow); }

@@ -1,0 +1,56 @@
+.admin-toolbar {
+	display: flex;
+	align-items: end;
+	gap: var(--tempo-space-4);
+	flex-wrap: wrap;
+	margin-block: var(--tempo-space-8) var(--tempo-space-4);
+
+	& .ds-field { inline-size: min(100%, 22rem); }
+	& p { color: var(--tempo-color-text-muted); font-size: var(--tempo-text-sm); }
+}
+
+.admin-table {
+	overflow: auto;
+	border: 1px solid var(--tempo-color-border);
+	border-radius: var(--tempo-radius-card);
+	background: var(--tempo-color-surface);
+
+	& table {
+		inline-size: 100%;
+		min-inline-size: 39rem;
+		border-collapse: collapse;
+		text-align: start;
+		font-size: var(--tempo-text-sm);
+		font-variant-numeric: tabular-nums;
+	}
+
+	& th, & td {
+		padding: var(--tempo-space-3);
+		text-align: start;
+		border-block-end: 1px solid var(--tempo-color-border);
+	}
+
+	& thead { background: var(--tempo-color-bg-muted); }
+	& th:first-child { min-inline-size: 11rem; }
+	& td:nth-child(2) { white-space: nowrap; }
+	& tbody tr:last-child > * { border-block-end: 0; }
+}
+
+.admin-table__product {
+	display: flex;
+	align-items: center;
+	gap: var(--tempo-space-3);
+	min-inline-size: 11rem;
+
+	& img { inline-size: 4.5rem; flex-shrink: 0; }
+	& span { overflow-wrap: anywhere; }
+}
+
+.admin-table__status {
+	display: inline-block;
+	border-radius: var(--tempo-radius-badge);
+	background: var(--tempo-color-accent-soft);
+	color: var(--tempo-color-text);
+	padding: var(--tempo-space-1) var(--tempo-space-2);
+	white-space: nowrap;
+}

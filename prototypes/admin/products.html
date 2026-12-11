@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Список товаров TEMPO для управления ассортиментом.">
+	<meta name="robots" content="noindex, nofollow">
+	<link rel="icon" href="../../assets/favicon/favicon.svg" type="image/svg+xml">
+	<title>Товары | TEMPO</title>
+	<link rel="stylesheet" href="../assets/css/main.css">
+	<script type="module" src="../assets/js/main.js"></script>
+</head>
+<body class="store-page store-page--admin">
+	<a class="store-skip" href="#main">К основному содержанию</a>
+	<header class="admin-bar">
+		<div class="store-wrap admin-bar__inner">
+			<a class="store-wordmark" href="../home.html" aria-label="TEMPO, витрина">TEMPO</a>
+			<nav aria-label="Управление магазином"><a href="products.html" aria-current="page">Товары</a><a href="orders.html">Заказы</a></nav>
+			<a class="ds-control ds-control--ghost" href="login.html">К экрану входа</a>
+		</div>
+	</header>
+<main class="store-wrap store-content" id="main" data-admin-products>
+	<div class="store-heading">
+		<div><h1>Товары</h1><p class="store-muted">Ассортимент и остатки на витрине.</p></div>
+		<a class="ds-control ds-control--primary" href="product-form.html?mode=new">Добавить товар</a>
+	</div>
+	<div class="admin-toolbar">
+		<div class="ds-field"><label for="product-query">Поиск товаров</label><input class="ds-field__control" id="product-query" type="search" placeholder="Название, бренд или артикул" data-admin-product-query></div>
+		<p role="status" data-admin-product-count></p>
+	</div>
+	<p class="store-success" role="status" data-saved-product hidden>Товар сохранён в демокаталоге.</p>
+	<div class="admin-table" tabindex="0" role="region" aria-label="Список товаров">
+		<table>
+			<caption class="sr-only">Товары, цены и остатки</caption>
+			<thead><tr><th scope="col">Товар</th><th scope="col">Артикул</th><th scope="col">Категория</th><th scope="col">Цена</th><th scope="col">Остаток</th><th scope="col">Действие</th></tr></thead>
+			<tbody data-admin-product-rows></tbody>
+		</table>
+	</div>
+	<p class="store-empty" data-admin-product-empty hidden>Товаров по этому запросу нет.</p>
+</main>
+<template data-admin-product-row>
+	<tr>
+		<th scope="row"><div class="admin-table__product"><img class="card__image" alt="" width="480" height="320"><span data-admin-name></span></div></th>
+		<td data-admin-sku></td><td data-admin-category></td><td data-admin-price></td><td data-admin-stock></td>
+		<td><a class="store-link" href="product-form.html" data-admin-edit>Редактировать</a></td>
+	</tr>
+</template>
+</body>
+</html>

@@ -1,0 +1,42 @@
+.order-dialog {
+	max-inline-size: min(36rem, calc(100% - var(--tempo-space-6)));
+	max-block-size: 90dvh;
+	inline-size: 100%;
+	margin: auto;
+	padding: var(--tempo-space-6);
+	border: 1px solid var(--tempo-color-border);
+	border-radius: var(--tempo-radius-card);
+	background: var(--tempo-color-surface);
+	color: var(--tempo-color-text);
+	box-shadow: var(--tempo-shadow-lg);
+
+	&::backdrop { background: color-mix(in srgb, var(--tempo-color-service-bg) 55%, transparent); }
+}
+
+.order-dialog__heading {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--tempo-space-3);
+	margin-block-end: var(--tempo-space-3);
+}
+
+.order-dialog__details {
+	margin-block-end: var(--tempo-space-4);
+
+	& div {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+		padding-block: var(--tempo-space-2);
+		border-block-end: 1px solid var(--tempo-color-border);
+	}
+
+	& dt { color: var(--tempo-color-text-muted); }
+	& dd { overflow-wrap: anywhere; }
+}
+
+.order-dialog__items {
+	list-style: disc;
+	padding-inline-start: var(--tempo-space-5);
+	margin-block: var(--tempo-space-2) var(--tempo-space-4);
+}

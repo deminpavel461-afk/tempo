@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Общие элементы — дизайн-система TEMPO</title>
+	<link rel="stylesheet" href="../../assets/css/main.css">
+	<link rel="icon" href="../../assets/favicon/favicon.svg" type="image/svg+xml">
+	<script type="module" src="../../assets/js/main.js"></script>
+</head>
+<body>
+<div class="ds-layout">
+	<aside class="ds-layout__sidebar ds-sidebar" id="ds-sidebar" data-ds-sidebar>
+		<a class="ds-sidebar__title" href="ui.html">TEMPO <span class="sr-only">— дизайн-система</span></a>
+		<button class="ds-control ds-sidebar__toggle" type="button" data-ds-toggle aria-expanded="false" aria-controls="ds-sidebar-panel">Разделы</button>
+		<div class="ds-sidebar__panel" id="ds-sidebar-panel">
+			<nav class="ds-sidebar__group" aria-label="Страницы дизайн-системы">
+				<a class="ds-sidebar__link" href="ui.html">Токены</a>
+				<a class="ds-sidebar__link ds-sidebar__link--active" href="general.html" aria-current="page">Общие элементы</a>
+				<a class="ds-sidebar__link" href="app-components.html">Компоненты магазина</a>
+			</nav>
+			<nav class="ds-sidebar__group" aria-label="Разделы страницы">
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#text" data-ds-anchor>Типографика</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#buttons" data-ds-anchor>Кнопки</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#fields" data-ds-anchor>Поля ввода</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#special" data-ds-anchor>Специальные поля</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#badges" data-ds-anchor>Бейджи и чипы</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#icons" data-ds-anchor>Иконки</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#dividers" data-ds-anchor>Разделители</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#avatars" data-ds-anchor>Аватары</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#tooltips" data-ds-anchor>Подсказки</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#modals" data-ds-anchor>Модальные окна</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#notifications" data-ds-anchor>Уведомления</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#pagination" data-ds-anchor>Пагинация</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#breadcrumbs" data-ds-anchor>Хлебные крошки</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#tabs" data-ds-anchor>Табы</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#accordion" data-ds-anchor>Аккордеон</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#skeleton" data-ds-anchor>Скелетоны</a>
+				<a class="ds-sidebar__link ds-sidebar__link--sub" href="#auth" data-ds-anchor>Формы авторизации</a>
+			</nav>
+		</div>
+	</aside>
+	<main class="ds-layout__main">
+		<header class="hero">
+			<div class="hero__copy">
+				<h1>Общие элементы</h1>
+				<p class="ds-specimen__description">Кнопки, поля, навигация и состояния интерфейса.</p>
+				<button class="ds-control " type="button" data-tempo-theme aria-pressed="false">Тёмная тема</button>
+			</div>
+			
+		</header>
+		<section class="ds-specimen" aria-labelledby="text">
+	<h2 id="text">Типографика</h2>
+<div class="ds-specimen__grid">
+<div class="ds-specimen__stack">
+<p class="ds-text ds-text--h1"><code>h1</code> Часы TEMPO</p>
+<p class="ds-text ds-text--h2"><code>h2</code> Механическая серия</p>
+<p class="ds-text ds-text--h3"><code>h3</code> Стальной браслет</p>
+<p class="ds-text ds-text--h4"><code>h4</code> Характеристики</p>
+</div>
+<div class="ds-specimen__stack">
+<p class="ds-text ds-text--body"><code>body</code> Сталь, сапфировое стекло, 39 мм</p>
+<p class="ds-text ds-text--lead"><code>lead</code> Сталь, сапфировое стекло, 39 мм</p>
+<p class="ds-text ds-text--small"><code>small</code> Сталь, сапфировое стекло, 39 мм</p>
+<p class="ds-text ds-text--muted"><code>muted</code> Сталь, сапфировое стекло, 39 мм</p>
+<p class="ds-text ds-text--link"><code>link</code> <a href="#breadcrumbs">К навигации</a></p>
+</div>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="buttons">
+	<h2 id="buttons">Кнопки</h2>
+<div class="ds-specimen__stack">
+<div class="ds-specimen__row">
+<button class="ds-control ds-control--primary" type="button" >В корзину</button>
+<button class="ds-control ds-control--secondary" type="button" >Сравнить</button>
+<button class="ds-control ds-control--ghost" type="button" >Подробнее</button>
+<button class="ds-control ds-control--danger" type="button" >Удалить</button>
+<button class="ds-control ds-control--link" type="button" >Все часы</button>
+</div>
+<div class="ds-specimen__row">
+<button class="ds-control ds-control--small" type="button" >Малая</button>
+<button class="ds-control ds-control--medium" type="button" >Стандартная</button>
+<button class="ds-control ds-control--large" type="button" >Крупная</button>
+</div>
+<div class="ds-specimen__row">
+<button class="ds-control ds-control--default" type="button" >Обычная</button>
+<button class="ds-control ds-control--hover" type="button" >Наведение</button>
+<button class="ds-control ds-control--active" type="button" >Нажатие</button>
+<button class="ds-control ds-control--focus" type="button" >Фокус</button>
+<button class="ds-control ds-control--disabled" type="button" disabled>Недоступна</button>
+<button class="ds-control ds-control--loading" type="button" aria-busy="true" disabled>Загрузка</button>
+</div>
+<div class="ds-specimen__row">
+<button class="ds-control " type="button" ><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 21l-5-5 M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0"/></svg>Поиск</button>
+<button class="ds-control ds-control--icon-only" type="button" aria-label="Поиск"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 21l-5-5 M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0"/></svg></button>
+</div>
+<button class="ds-control ds-control--full-width" type="button" >На всю ширину</button>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="fields">
+	<h2 id="fields">Поля ввода</h2>
+<div class="ds-specimen__grid">
+<label class="ds-field"><span>Название</span><input class="ds-field__control" type="text" placeholder="Название"></label>
+<label class="ds-field"><span>Поиск</span><input class="ds-field__control" type="search" placeholder="Поиск"></label>
+<label class="ds-field"><span>Электронная почта</span><input class="ds-field__control" type="email" placeholder="Электронная почта"></label>
+<label class="ds-field"><span>Телефон</span><input class="ds-field__control" type="tel" placeholder="Телефон"></label>
+<label class="ds-field"><span>Пароль</span><input class="ds-field__control" type="password" placeholder="Пароль"></label>
+<label class="ds-field"><span>Количество</span><input class="ds-field__control" type="number" min="1" value="1"></label>
+<label class="ds-field"><span>Комментарий</span><textarea class="ds-field__control" rows="2" placeholder="Комментарий к заказу"></textarea></label>
+<label class="ds-field"><span>Список брендов</span><select class="ds-field__control" >
+<option>Все бренды</option>
+<option>Городская серия</option>
+<option>Механика</option>
+</select></label>
+<label class="ds-field"><span>Бренд с подсказкой</span><input class="ds-field__control" type="search" list="brand-options"><datalist id="brand-options"><option value="TEMPO"><option value="Городская серия"></datalist></label>
+<label class="ds-field"><span>Несколько коллекций</span><select class="ds-field__control" multiple size="3">
+<option>Все бренды</option>
+<option>Городская серия</option>
+<option>Механика</option>
+</select></label>
+<label class="ds-field"><span>Только в наличии</span><input class="ds-field__control" type="checkbox" checked></label>
+<label class="ds-field"><span>Оплата картой</span><input class="ds-field__control" type="radio" name="payment" checked></label>
+<label class="ds-field"><span>Уведомления о заказе</span><input class="ds-field__control ds-field__control--toggle" type="checkbox" role="switch" checked></label>
+<label class="ds-field"><span>Максимальная цена</span><input class="ds-field__control" type="range" min="2000" max="50000" value="25000"></label>
+<fieldset><legend>Диапазон цен</legend><label class="ds-field"><span>От</span><input class="ds-field__control" type="range" min="2000" max="50000" value="9000" data-range-min></label><label class="ds-field"><span>До</span><input class="ds-field__control" type="range" min="2000" max="50000" value="34000" data-range-max></label></fieldset>
+<label class="ds-field"><span>Обычное поле</span><input class="ds-field__control" type="text" placeholder="Коллекция"></label>
+<label class="ds-field"><span>Поле в фокусе</span><input class="ds-field__control ds-control--focus" type="text" ></label>
+<label class="ds-field"><span>Заполненное поле</span><input class="ds-field__control" type="text" value="Механические часы"></label>
+<label class="ds-field"><span>Неверный email</span><input class="ds-field__control" type="email" aria-invalid="true" value="tempo" aria-describedby="email-error"><span id="email-error" class="ds-status--error">Укажите адрес целиком.</span></label>
+<label class="ds-field"><span>Недоступное поле</span><input class="ds-field__control" type="text" disabled></label>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="special">
+	<h2 id="special">Специальные поля</h2>
+<div class="ds-specimen__grid">
+<label class="ds-field"><span>Метки через запятую</span><input class="ds-field__control" type="text" value="сталь, механика"></label>
+<label class="ds-field"><span>Количество</span><input class="ds-field__control" type="number" min="1" max="10" value="1"></label>
+<label class="ds-field"><span>Перетащите фото или выберите файл</span><input class="ds-field__control ds-field__control--drop" type="file" accept="image/*"></label>
+<label class="ds-field"><span>Цвет ремешка</span><input class="ds-field__control ds-field__control--color" type="color" value="#8b5726"></label>
+<fieldset><legend>Размер корпуса</legend><div class="ds-specimen__row">
+<label class="badge"><input class="ds-field__control" type="radio" name="case-size"> 36 мм</label>
+<label class="badge"><input class="ds-field__control" type="radio" name="case-size" checked> 39 мм</label>
+<label class="badge"><input class="ds-field__control" type="radio" name="case-size"> 42 мм</label>
+</div></fieldset>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="badges">
+	<h2 id="badges">Бейджи и чипы</h2>
+<div class="ds-specimen__row">
+<span class="badge badge--sm">Новинка</span>
+<span class="badge badge--md">В наличии</span>
+<span class="badge badge--lg">Бестселлер</span>
+<span class="badge">Сталь</span>
+<span class="badge" data-ds-dismissible>Механика <button class="ds-control ds-control--icon-only" type="button" data-ds-dismiss aria-label="Убрать фильтр"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12 M18 6L6 18"/></svg></button></span>
+<span class="badge" aria-label="Товаров в корзине: 2">2</span>
+<span class="badge" aria-label="Есть новое уведомление"><span aria-hidden="true">●</span></span>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="icons">
+	<h2 id="icons">Иконки</h2>
+<div class="ds-specimen__row">
+<div class="ds-specimen__stack">
+<p class="ds-specimen__description">xs</p>
+<svg class="ds-icon ds-text--icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg>
+</div>
+<div class="ds-specimen__stack">
+<p class="ds-specimen__description">sm</p>
+<svg class="ds-icon ds-text--icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg>
+</div>
+<div class="ds-specimen__stack">
+<p class="ds-specimen__description">md</p>
+<svg class="ds-icon ds-text--icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg>
+</div>
+<div class="ds-specimen__stack">
+<p class="ds-specimen__description">lg</p>
+<svg class="ds-icon ds-text--icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg>
+</div>
+<div class="ds-specimen__stack">
+<p class="ds-specimen__description">xl</p>
+<svg class="ds-icon ds-text--icon-xl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg>
+</div>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="dividers">
+	<h2 id="dividers">Разделители</h2>
+<div class="ds-specimen__stack">
+<div class="ds-specimen__divider" role="separator"></div>
+<div class="ds-specimen__divider ds-specimen__divider--vertical" role="separator" aria-orientation="vertical"></div>
+<div class="ds-specimen__divider">или</div>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="avatars">
+	<h2 id="avatars">Аватары</h2>
+<div class="ds-specimen__stack">
+<div class="ds-specimen__row">
+<p class="ds-specimen__description">xs</p>
+<span class="ds-avatar ds-avatar--xs"><img class="ds-specimen__image" src="../../assets/img/tempo-watch-detail.jpg" alt="Фотография часов в профиле" width="48" height="48" loading="lazy"></span>
+<span class="ds-avatar ds-avatar--xs" role="img" aria-label="Инициалы Анны Марковой">АМ</span>
+<span class="ds-avatar ds-avatar--xs" role="img" aria-label="Профиль без аватара"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg></span>
+</div>
+<div class="ds-specimen__row">
+<p class="ds-specimen__description">sm</p>
+<span class="ds-avatar ds-avatar--sm"><img class="ds-specimen__image" src="../../assets/img/tempo-watch-detail.jpg" alt="Фотография часов в профиле" width="48" height="48" loading="lazy"></span>
+<span class="ds-avatar ds-avatar--sm" role="img" aria-label="Инициалы Анны Марковой">АМ</span>
+<span class="ds-avatar ds-avatar--sm" role="img" aria-label="Профиль без аватара"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg></span>
+</div>
+<div class="ds-specimen__row">
+<p class="ds-specimen__description">md</p>
+<span class="ds-avatar ds-avatar--md"><img class="ds-specimen__image" src="../../assets/img/tempo-watch-detail.jpg" alt="Фотография часов в профиле" width="48" height="48" loading="lazy"></span>
+<span class="ds-avatar ds-avatar--md" role="img" aria-label="Инициалы Анны Марковой">АМ</span>
+<span class="ds-avatar ds-avatar--md" role="img" aria-label="Профиль без аватара"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg></span>
+</div>
+<div class="ds-specimen__row">
+<p class="ds-specimen__description">lg</p>
+<span class="ds-avatar ds-avatar--lg"><img class="ds-specimen__image" src="../../assets/img/tempo-watch-detail.jpg" alt="Фотография часов в профиле" width="48" height="48" loading="lazy"></span>
+<span class="ds-avatar ds-avatar--lg" role="img" aria-label="Инициалы Анны Марковой">АМ</span>
+<span class="ds-avatar ds-avatar--lg" role="img" aria-label="Профиль без аватара"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg></span>
+</div>
+<div class="ds-specimen__row">
+<p class="ds-specimen__description">xl</p>
+<span class="ds-avatar ds-avatar--xl"><img class="ds-specimen__image" src="../../assets/img/tempo-watch-detail.jpg" alt="Фотография часов в профиле" width="48" height="48" loading="lazy"></span>
+<span class="ds-avatar ds-avatar--xl" role="img" aria-label="Инициалы Анны Марковой">АМ</span>
+<span class="ds-avatar ds-avatar--xl" role="img" aria-label="Профиль без аватара"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg></span>
+</div>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="tooltips">
+	<h2 id="tooltips">Подсказки</h2>
+<div class="ds-specimen__row">
+<span class="ds-tooltip"><button class="ds-control " type="button" aria-describedby="tip-top">Сверху</button><span class="ds-tooltip__bubble ds-tooltip__bubble--top" id="tip-top" role="tooltip">Детали часов</span></span>
+<span class="ds-tooltip"><button class="ds-control " type="button" aria-describedby="tip-right">Справа</button><span class="ds-tooltip__bubble ds-tooltip__bubble--right" id="tip-right" role="tooltip">Детали часов</span></span>
+<span class="ds-tooltip"><button class="ds-control " type="button" aria-describedby="tip-bottom">Снизу</button><span class="ds-tooltip__bubble ds-tooltip__bubble--bottom" id="tip-bottom" role="tooltip">Детали часов</span></span>
+<span class="ds-tooltip"><button class="ds-control " type="button" aria-describedby="tip-left">Слева</button><span class="ds-tooltip__bubble ds-tooltip__bubble--left" id="tip-left" role="tooltip">Детали часов</span></span>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="modals">
+	<h2 id="modals">Модальные окна</h2>
+<div class="ds-specimen__row">
+<button class="ds-control " type="button" data-modal-open="modal-sm">Малое окно</button>
+<dialog class="modal modal--sm" id="modal-sm" aria-labelledby="modal-title-sm">
+<header class="modal__header"><h3 id="modal-title-sm">Условия возврата</h3><form method="dialog"><button class="ds-control ds-control--icon-only" type="button" data-modal-close aria-label="Закрыть"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12 M18 6L6 18"/></svg></button></form></header>
+<p class="modal__body">Подробности о возврате доступны в информации о заказе.</p>
+<footer class="modal__footer"><form method="dialog"><button class="ds-control" type="submit">Понятно</button></form></footer>
+</dialog>
+<button class="ds-control " type="button" data-modal-open="modal-md">Среднее окно</button>
+<dialog class="modal modal--md" id="modal-md" aria-labelledby="modal-title-md">
+<header class="modal__header"><h3 id="modal-title-md">Условия возврата</h3><form method="dialog"><button class="ds-control ds-control--icon-only" type="button" data-modal-close aria-label="Закрыть"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12 M18 6L6 18"/></svg></button></form></header>
+<p class="modal__body">Подробности о возврате доступны в информации о заказе.</p>
+<footer class="modal__footer"><form method="dialog"><button class="ds-control" type="submit">Понятно</button></form></footer>
+</dialog>
+<button class="ds-control " type="button" data-modal-open="modal-lg">Большое окно</button>
+<dialog class="modal modal--lg" id="modal-lg" aria-labelledby="modal-title-lg">
+<header class="modal__header"><h3 id="modal-title-lg">Условия возврата</h3><form method="dialog"><button class="ds-control ds-control--icon-only" type="button" data-modal-close aria-label="Закрыть"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12 M18 6L6 18"/></svg></button></form></header>
+<p class="modal__body">Подробности о возврате доступны в информации о заказе.</p>
+<footer class="modal__footer"><form method="dialog"><button class="ds-control" type="submit">Понятно</button></form></footer>
+</dialog>
+<button class="ds-control " type="button" data-modal-open="modal-full">На всю страницу</button>
+<dialog class="modal modal--full" id="modal-full" aria-labelledby="modal-title-full">
+<header class="modal__header"><h3 id="modal-title-full">Условия возврата</h3><form method="dialog"><button class="ds-control ds-control--icon-only" type="button" data-modal-close aria-label="Закрыть"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12 M18 6L6 18"/></svg></button></form></header>
+<p class="modal__body">Подробности о возврате доступны в информации о заказе.</p>
+<footer class="modal__footer"><form method="dialog"><button class="ds-control" type="submit">Понятно</button></form></footer>
+</dialog>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="notifications">
+	<h2 id="notifications">Уведомления</h2>
+<div class="ds-specimen__grid">
+<div class="ds-specimen__stack">
+<div class="ds-status ds-status--success" data-ds-dismissible>Товар добавлен в избранное<button class="ds-control " type="button" data-ds-dismiss>Скрыть</button></div>
+<button class="ds-control " type="button" data-ds-toast="toast-success" aria-controls="toast-success">Показать сообщение</button>
+<div id="toast-success" class="ds-status ds-status--toast ds-status--success" role="status" hidden>Товар добавлен в избранное</div>
+</div>
+<div class="ds-specimen__stack">
+<div class="ds-status ds-status--warning" data-ds-dismissible>В наличии один экземпляр<button class="ds-control " type="button" data-ds-dismiss>Скрыть</button></div>
+<button class="ds-control " type="button" data-ds-toast="toast-warning" aria-controls="toast-warning">Показать сообщение</button>
+<div id="toast-warning" class="ds-status ds-status--toast ds-status--warning" role="status" hidden>В наличии один экземпляр</div>
+</div>
+<div class="ds-specimen__stack">
+<div class="ds-status ds-status--error" data-ds-dismissible>Введите действующий email<button class="ds-control " type="button" data-ds-dismiss>Скрыть</button></div>
+<button class="ds-control " type="button" data-ds-toast="toast-error" aria-controls="toast-error">Показать сообщение</button>
+<div id="toast-error" class="ds-status ds-status--toast ds-status--error" role="status" hidden>Введите действующий email</div>
+</div>
+<div class="ds-specimen__stack">
+<div class="ds-status ds-status--info" data-ds-dismissible>Доставка рассчитана<button class="ds-control " type="button" data-ds-dismiss>Скрыть</button></div>
+<button class="ds-control " type="button" data-ds-toast="toast-info" aria-controls="toast-info">Показать сообщение</button>
+<div id="toast-info" class="ds-status ds-status--toast ds-status--info" role="status" hidden>Доставка рассчитана</div>
+</div>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="pagination">
+	<h2 id="pagination">Пагинация</h2>
+<div class="ds-specimen__stack">
+<div class="ds-specimen__stack" data-ds-pagination><nav class="nav" aria-label="Страницы каталога"><div class="ds-specimen__row">
+<button class="ds-control " type="button" data-ds-page="prev">Назад</button>
+<button class="ds-control " type="button" data-ds-page="1" aria-current="page">1</button>
+<button class="ds-control " type="button" data-ds-page="2">2</button>
+<button class="ds-control " type="button" data-ds-page="3">3</button>
+<button class="ds-control " type="button" data-ds-page="next">Далее</button>
+</div></nav><output aria-live="polite">Страница 1 из 3</output></div>
+<div class="ds-specimen__stack" data-ds-pagination><nav class="nav" aria-label="Листание каталога"><div class="ds-specimen__row">
+<button class="ds-control " type="button" data-ds-page="prev">Назад</button>
+<button class="ds-control " type="button" data-ds-page="next">Далее</button>
+</div></nav><output aria-live="polite">Страница 1 из 3</output></div>
+<div class="ds-specimen__stack" data-ds-pagination><nav class="nav" aria-label="Загрузка каталога"><div class="ds-specimen__row">
+<button class="ds-control " type="button" data-ds-page="more">Показать ещё</button>
+</div></nav><output aria-live="polite">Страница 1 из 3</output></div>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="breadcrumbs">
+	<h2 id="breadcrumbs">Хлебные крошки</h2>
+<nav class="nav" aria-label="Хлебные крошки"><ol class="nav__trail"><li><a href="ui.html">TEMPO</a></li><li><a href="app-components.html#catalog-filters">Каталог</a></li><li aria-current="page">Механические часы</li></ol></nav>
+</section>
+		<section class="ds-specimen" aria-labelledby="tabs">
+	<h2 id="tabs">Табы</h2>
+<div class="ds-specimen__grid">
+<div class="ds-specimen__stack">
+<p class="ds-specimen__description">Линия, малый размер</p>
+<div class="ds-tabs ds-tabs--underline" data-tabs>
+<div class="ds-specimen__row" role="tablist" aria-label="Информация о модели">
+<button class="ds-control ds-tabs__tab ds-control--small" type="button" role="tab" id="tabs-underline-sm-tab-0" aria-selected="true" aria-controls="tabs-underline-sm-panel-0" tabindex="0"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg>Описание</button>
+<button class="ds-control ds-tabs__tab ds-control--small" type="button" role="tab" id="tabs-underline-sm-tab-1" aria-selected="false" aria-controls="tabs-underline-sm-panel-1" tabindex="-1"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg>Доставка</button>
+</div>
+<p id="tabs-underline-sm-panel-0" role="tabpanel" aria-labelledby="tabs-underline-sm-tab-0" tabindex="0">Стальной корпус, диаметр 39 мм.</p>
+<p id="tabs-underline-sm-panel-1" role="tabpanel" aria-labelledby="tabs-underline-sm-tab-1" tabindex="0" hidden>Доступные способы доставки появятся при оформлении.</p>
+</div>
+</div>
+<div class="ds-specimen__stack">
+<p class="ds-specimen__description">Линия, стандартный размер</p>
+<div class="ds-tabs ds-tabs--underline" data-tabs>
+<div class="ds-specimen__row" role="tablist" aria-label="Информация о модели">
+<button class="ds-control ds-tabs__tab" type="button" role="tab" id="tabs-underline-md-tab-0" aria-selected="true" aria-controls="tabs-underline-md-panel-0" tabindex="0"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg>Описание</button>
+<button class="ds-control ds-tabs__tab" type="button" role="tab" id="tabs-underline-md-tab-1" aria-selected="false" aria-controls="tabs-underline-md-panel-1" tabindex="-1"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg>Доставка</button>
+</div>
+<p id="tabs-underline-md-panel-0" role="tabpanel" aria-labelledby="tabs-underline-md-tab-0" tabindex="0">Стальной корпус, диаметр 39 мм.</p>
+<p id="tabs-underline-md-panel-1" role="tabpanel" aria-labelledby="tabs-underline-md-tab-1" tabindex="0" hidden>Доступные способы доставки появятся при оформлении.</p>
+</div>
+</div>
+<div class="ds-specimen__stack">
+<p class="ds-specimen__description">Капсулы, малый размер</p>
+<div class="ds-tabs ds-tabs--pills" data-tabs>
+<div class="ds-specimen__row" role="tablist" aria-label="Информация о модели">
+<button class="ds-control ds-tabs__tab ds-control--small" type="button" role="tab" id="tabs-pills-sm-tab-0" aria-selected="true" aria-controls="tabs-pills-sm-panel-0" tabindex="0"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg>Описание</button>
+<button class="ds-control ds-tabs__tab ds-control--small" type="button" role="tab" id="tabs-pills-sm-tab-1" aria-selected="false" aria-controls="tabs-pills-sm-panel-1" tabindex="-1"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg>Доставка</button>
+</div>
+<p id="tabs-pills-sm-panel-0" role="tabpanel" aria-labelledby="tabs-pills-sm-tab-0" tabindex="0">Стальной корпус, диаметр 39 мм.</p>
+<p id="tabs-pills-sm-panel-1" role="tabpanel" aria-labelledby="tabs-pills-sm-tab-1" tabindex="0" hidden>Доступные способы доставки появятся при оформлении.</p>
+</div>
+</div>
+<div class="ds-specimen__stack">
+<p class="ds-specimen__description">Капсулы, стандартный размер</p>
+<div class="ds-tabs ds-tabs--pills" data-tabs>
+<div class="ds-specimen__row" role="tablist" aria-label="Информация о модели">
+<button class="ds-control ds-tabs__tab" type="button" role="tab" id="tabs-pills-md-tab-0" aria-selected="true" aria-controls="tabs-pills-md-panel-0" tabindex="0"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg>Описание</button>
+<button class="ds-control ds-tabs__tab" type="button" role="tab" id="tabs-pills-md-tab-1" aria-selected="false" aria-controls="tabs-pills-md-panel-1" tabindex="-1"><svg class="ds-icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/></svg>Доставка</button>
+</div>
+<p id="tabs-pills-md-panel-0" role="tabpanel" aria-labelledby="tabs-pills-md-tab-0" tabindex="0">Стальной корпус, диаметр 39 мм.</p>
+<p id="tabs-pills-md-panel-1" role="tabpanel" aria-labelledby="tabs-pills-md-tab-1" tabindex="0" hidden>Доступные способы доставки появятся при оформлении.</p>
+</div>
+</div>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="accordion">
+	<h2 id="accordion">Аккордеон</h2>
+<div class="ds-specimen__grid">
+<div class="ds-specimen__stack">
+<p class="ds-specimen__description">Один открытый ответ</p>
+<div data-accordion="single"><details class="ds-disclosure" open><summary>Как выбрать диаметр корпуса?</summary><p>Измерьте запястье и сравните с шириной циферблата.</p></details><details class="ds-disclosure"><summary>Как ухаживать за браслетом?</summary><p>Протирайте стальной браслет мягкой сухой тканью.</p></details></div>
+</div>
+<div class="ds-specimen__stack">
+<p class="ds-specimen__description">Несколько открытых ответов</p>
+<div data-accordion="multiple"><details class="ds-disclosure" open><summary>Как выбрать диаметр корпуса?</summary><p>Измерьте запястье и сравните с шириной циферблата.</p></details><details class="ds-disclosure"><summary>Как ухаживать за браслетом?</summary><p>Протирайте стальной браслет мягкой сухой тканью.</p></details></div>
+</div>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="skeleton">
+	<h2 id="skeleton">Скелетоны</h2>
+<div class="ds-specimen__grid">
+<div class="ds-specimen__stack">
+<p class="ds-specimen__description">Текст</p>
+<div class="ds-specimen__skeleton ds-specimen__skeleton--text" aria-hidden="true"></div>
+</div>
+<div class="ds-specimen__stack">
+<p class="ds-specimen__description">Аватар</p>
+<div class="ds-specimen__skeleton ds-specimen__skeleton--avatar" aria-hidden="true"></div>
+</div>
+<div class="ds-specimen__stack">
+<p class="ds-specimen__description">Карточка</p>
+<div class="ds-specimen__skeleton ds-specimen__skeleton--card" aria-hidden="true"></div>
+</div>
+<div class="ds-specimen__stack">
+<p class="ds-specimen__description">Строка таблицы</p>
+<div class="ds-specimen__skeleton ds-specimen__skeleton--table-row" aria-hidden="true"></div>
+</div>
+</div>
+</section>
+		<section class="ds-specimen" aria-labelledby="auth">
+	<h2 id="auth">Формы авторизации</h2>
+<div class="ds-specimen__grid">
+<form class="card" data-ds-form aria-label="Вход"><h3>Вход</h3><label class="ds-field"><span>Электронная почта</span><input class="ds-field__control" type="email" autocomplete="email" required></label><label class="ds-field"><span>Пароль</span><input class="ds-field__control" type="password" autocomplete="current-password" required></label><button class="ds-control ds-control--primary" type="submit">Войти</button><output aria-live="polite"></output></form>
+<form class="card" data-ds-form aria-label="Регистрация"><h3>Регистрация</h3><label class="ds-field"><span>Имя</span><input class="ds-field__control" type="text" autocomplete="name" required></label><label class="ds-field"><span>Электронная почта</span><input class="ds-field__control" type="email" autocomplete="email" required></label><label class="ds-field"><span>Пароль</span><input class="ds-field__control" type="password" autocomplete="new-password" required></label><button class="ds-control ds-control--primary" type="submit">Зарегистрироваться</button><output aria-live="polite"></output></form>
+<form class="card" data-ds-form aria-label="Восстановление пароля"><h3>Восстановление пароля</h3><label class="ds-field"><span>Электронная почта</span><input class="ds-field__control" type="email" autocomplete="email" required></label><button class="ds-control ds-control--primary" type="submit">Отправить ссылку</button><output aria-live="polite"></output></form>
+</div>
+</section>
+	</main>
+</div>
+</body>
+</html>

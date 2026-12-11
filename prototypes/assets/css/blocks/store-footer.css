@@ -1,0 +1,16 @@
+.store-footer {
+	padding-block: var(--tempo-space-10);
+	background: var(--tempo-color-service-bg);
+	color: var(--tempo-color-service-text);
+	font-size: var(--tempo-text-sm);
+}
+
+.store-footer__grid {
+	display: grid;
+	grid-template-columns: 1.3fr 1fr 1fr;
+	gap: var(--tempo-space-8);
+
+	& > * { display: grid; align-content: start; gap: var(--tempo-space-2); }
+
+	@media (max-width: 600px) { grid-template-columns: 1fr; gap: var(--tempo-space-6); }
+}

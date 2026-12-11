@@ -1,0 +1,22 @@
+.card {
+	display: grid;
+	align-content: start;
+	gap: var(--tempo-space-3);
+	min-inline-size: 0;
+	padding: var(--tempo-space-4);
+	border-radius: var(--tempo-radius-card);
+	background: var(--tempo-color-surface);
+	box-shadow: var(--tempo-shadow-card);
+}
+
+.card__image {
+	display: block;
+	inline-size: 100%;
+	block-size: auto;
+	aspect-ratio: 3 / 2;
+	object-fit: cover;
+	border-radius: var(--tempo-radius-image);
+	background: var(--tempo-color-bg-muted);
+}
+
+.card__price { font-weight: var(--tempo-weight-bold); font-variant-numeric: tabular-nums; }

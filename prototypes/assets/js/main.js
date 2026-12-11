@@ -1,0 +1,31 @@
+import { initPasswordToggle } from '../../../assets/js/modules/password-toggle.js';
+import { initAdminLogin } from './modules/admin-login.js';
+import { initAdminOrders } from './modules/admin-orders.js';
+import { initAdminProductEditor } from './modules/admin-product-editor.js';
+import { initAdminProducts } from './modules/admin-products.js';
+import { initCart } from './modules/cart.js';
+import { initCatalog } from './modules/catalog.js';
+import { initCheckout } from './modules/checkout.js';
+import { initFavorites } from './modules/favorites.js';
+import { initFeaturedProduct } from './modules/featured-product.js';
+import { initGallery } from './modules/gallery.js';
+import { initNotify } from './modules/notify.js';
+import { initProductDetails } from './modules/product-details.js';
+import { initProductList } from './modules/product-list.js';
+
+document.addEventListener('DOMContentLoaded', () => {
+	initNotify();
+	initProductDetails();
+	initProductList();
+	initCatalog();
+	initGallery();
+	initFavorites();
+	initFeaturedProduct();
+	initCart();
+	initCheckout();
+	initPasswordToggle();
+	initAdminLogin();
+	initAdminProducts();
+	initAdminProductEditor();
+	initAdminOrders();
+});

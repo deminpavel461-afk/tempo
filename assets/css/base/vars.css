@@ -1,0 +1,277 @@
+/*
+Глобальные токены проекта.
+
+Правило (см. .docs/specs/css-component-vars.md):
+— дефолты ВСЕХ переменных объявляются в :root;
+— тёмная тема переопределяет их в .dark-mode парным блоком;
+— компоненты только читают переменные, никогда не объявляют их у себя.
+
+Класс .dark-mode ставится на <html> синхронным скриптом в <head>
+(templates/components/theme-init.tpl).
+
+Направление: тёплая бумага и чернила. Серые уведены в зелёно-жёлтую
+сторону, поэтому белое поле читается как лист, а не как экран. Акцент
+один — зелёный, и он появляется только там, где нажимают: первичное
+действие, активный статус, фокус. Всё остальное держат линии, вес
+шрифта и воздух.
+*/
+
+:root {
+	/* ── Поверхности ─────────────────────────────────────── */
+	--color-bg-primary: #ffffff;
+	--color-bg-secondary: #f4f4f2;
+	--color-bg-tertiary: #eaeae6;
+
+	/*
+	── Чернила ──────────────────────────────────────────────
+	Четыре ступени серого. Каждая проверена на контраст с той
+	поверхностью, где реально стоит: muted и placeholder — на заливке
+	поля (#f4f4f2 и #eaeae6), faint — на белом листе. Служебные подписи
+	в этом интерфейсе набраны кеглем 10–15px, поэтому все четыре держат
+	порог 4.5:1, а не 3:1.
+	*/
+	--color-text-primary: #111310;
+	--color-text-secondary: #4b4b46;
+	--color-text-muted: #6d6d67;
+	--color-text-faint: #767670;
+	--color-text-placeholder: #6a6a64;
+
+	/* ── Линии ───────────────────────────────────────────── */
+	--color-border: #e5e5e1;
+	--color-border-soft: #efefec;
+	--color-border-strong: #d3d3ce;
+
+	/* ── Акцент ──────────────────────────────────────────── */
+	--color-accent: #17c964;
+	--color-accent-hover: #12a854;
+	--color-accent-soft: #e7f8ee;
+	/* Текст поверх акцентной заливки — тёмная хвоя, не белый. */
+	--color-on-accent: #ffffff;
+
+	/* Акцент как текст на светлом фоне: заливочный зелёный не проходит
+	   по контрасту, поэтому для подписей берётся затемнённый. */
+	--color-accent-text: #0e7c40;
+
+	/* ── Сигналы ─────────────────────────────────────────── */
+	--color-danger: #c0392b;
+	--color-danger-soft: #fbeae7;
+	--color-warning: #8a5a00;
+	--color-warning-soft: #fbf0dd;
+
+	/* ── Фокус и выделение ───────────────────────────────── */
+	--color-focus: #111310;
+	--color-selection-bg: #cdf3de;
+	--color-selection-text: #0b2417;
+
+	/* ── Шрифты ──────────────────────────────────────────── */
+	--font-base: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI",
+		Roboto, Arial, sans-serif;
+	--font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, "SF Mono",
+		Menlo, Consolas, monospace;
+
+	/* ── Начертания ──────────────────────────────────────── */
+	--weight-regular: 400;
+	--weight-medium: 500;
+	--weight-semibold: 600;
+	--weight-bold: 700;
+	--weight-black: 800;
+
+	/* ── Типографическая шкала ───────────────────────────── */
+	--font-size-3xs: 10px;
+	--font-size-xs: 12.5px;
+	--font-size-sm: 13.5px;
+	--font-size-base: 15px;
+	--font-size-md: 16px;
+	--font-size-lg: 17px;
+	--font-size-xl: 19px;
+	--font-size-2xl: clamp(22px, 1.1rem + 1.1vw, 28px);
+	--font-size-h2: clamp(26px, 1.3rem + 1.6vw, 36px);
+	--font-size-h1: clamp(34px, 1.5rem + 3vw, 52px);
+
+	--line-height-base: 1.6;
+	--line-height-prose: 1.75;
+	--line-height-tight: 1.2;
+	--line-height-heading: 1.04;
+
+	/* Крупный кегль набирается плотнее мелкого — иначе заголовок
+	   рассыпается на отдельные слова. */
+	--tracking-display: -0.03em;
+	--tracking-heading: -0.02em;
+	--tracking-tight: -0.01em;
+	--tracking-meta: 0.1em;
+
+	/* ── Отступы ─────────────────────────────────────────── */
+	--space-1: 4px;
+	--space-2: 8px;
+	--space-3: 12px;
+	--space-4: 16px;
+	--space-5: 22px;
+	--space-6: 32px;
+	--space-7: 44px;
+	--space-8: 64px;
+	--space-9: 96px;
+
+	/* ── Геометрия ───────────────────────────────────────── */
+	--radius-sm: 12px;
+	--radius-md: 14px;
+	--radius-lg: 18px;
+	--radius-pill: 999px;
+
+	--container-width: 1240px;
+	/* Колонка чтения: 792px - padding = 720px при кегле 17px — это ~72 знака в строке.
+	   Она же ограничивает форму, и это ровно та ширина, на которой
+	   поле ввода ещё сканируется одним движением глаза. */
+	--container-narrow: 784px;
+	--measure: 68ch;
+}
+
+.dark-mode {
+	--color-bg-primary: #111310;
+	--color-bg-secondary: #1b1e19;
+	--color-bg-tertiary: #24271f;
+
+	--color-text-primary: #f3f3ef;
+	--color-text-secondary: #c0c0b8;
+	--color-text-muted: #9a9a92;
+	--color-text-faint: #8e8e88;
+	--color-text-placeholder: #8b8d86;
+
+	--color-border: #282b24;
+	--color-border-soft: #1f221c;
+	--color-border-strong: #3b3f36;
+
+	--color-accent: #17c964;
+	--color-accent-hover: #2fdc79;
+	--color-accent-soft: #14261b;
+	--color-on-accent: #ffffff;
+	--color-accent-text: #3ddb84;
+
+	--color-danger: #ff8a7a;
+	--color-danger-soft: #2a1613;
+	--color-warning: #e0a03c;
+	--color-warning-soft: #291f12;
+
+	--color-focus: #f3f3ef;
+	--color-selection-bg: #17402a;
+	--color-selection-text: #eafaf1;
+}
+
+
+/* TEMPO · токены витрины. Имена изолированы от стартового интерфейса. */
+:root,
+.ds-theme-light {
+	--tempo-color-bg: #FCFAF7;
+	--tempo-color-service-bg: var(--tempo-color-text);
+	--tempo-color-service-text: var(--tempo-color-text-inverse);
+	--tempo-color-surface: #FFFFFF;
+	--tempo-color-bg-muted: #F2F1EF;
+	--tempo-color-text: #171717;
+	--tempo-color-text-secondary: #48433D;
+	--tempo-color-text-muted: #64605A;
+	--tempo-color-text-inverse: #FFFFFF;
+	--tempo-color-accent: #8B5726;
+	--tempo-color-accent-hover: #75451A;
+	--tempo-color-accent-active: #643812;
+	--tempo-color-accent-soft: #F3E7D6;
+	--tempo-color-secondary: #6A4E38;
+	--tempo-color-secondary-accent-hover: #503B2B;
+	--tempo-color-secondary-accent-soft: #EEE6DE;
+	--tempo-color-success: #2C6A51;
+	--tempo-color-warning: #805719;
+	--tempo-color-danger: #A63E34;
+	--tempo-color-info: #325C76;
+	--tempo-color-border: #DED8D0;
+	--tempo-color-border-strong: #8A8175;
+	--tempo-color-border-muted: #EDE8E0;
+	--tempo-product-sale: #A63E34;
+	--tempo-product-new: #2C6A51;
+	--tempo-product-hit: #8B5726;
+	--tempo-product-out-of-stock: #64605A;
+	--tempo-font-primary: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+	--tempo-font-accent: "Playfair Display", Georgia, "Times New Roman", serif;
+	--tempo-font-secondary: system-ui, -apple-system, "Segoe UI", sans-serif;
+	--tempo-text-xs: 0.75rem;
+	--tempo-text-sm: 0.875rem;
+	--tempo-text-base: 1rem;
+	--tempo-text-lg: 1.125rem;
+	--tempo-text-xl: 1.5rem;
+	--tempo-text-2xl: 2rem;
+	--tempo-text-3xl: 2.5rem;
+	--tempo-text-4xl: 4rem;
+	--tempo-weight-regular: 400;
+	--tempo-weight-medium: 500;
+	--tempo-weight-semibold: 600;
+	--tempo-weight-bold: 700;
+	--tempo-leading-tight: 1.15;
+	--tempo-leading-normal: 1.5;
+	--tempo-leading-relaxed: 1.65;
+	--tempo-tracking-tight: -0.025em;
+	--tempo-tracking-normal: 0;
+	--tempo-tracking-wide: 0.08em;
+	--tempo-space-0: 0;
+	--tempo-space-1: 0.25rem;
+	--tempo-space-2: 0.5rem;
+	--tempo-space-3: 0.75rem;
+	--tempo-space-4: 1rem;
+	--tempo-space-5: 1.25rem;
+	--tempo-space-6: 1.5rem;
+	--tempo-space-8: 2rem;
+	--tempo-space-10: 2.5rem;
+	--tempo-space-12: 3rem;
+	--tempo-space-16: 4rem;
+	--tempo-space-20: 5rem;
+	--tempo-space-24: 6rem;
+	--tempo-radius-none: 0;
+	--tempo-radius-sm: 4px;
+	--tempo-radius-md: 8px;
+	--tempo-radius-lg: 12px;
+	--tempo-radius-xl: 16px;
+	--tempo-radius-2xl: 24px;
+	--tempo-radius-full: 9999px;
+	--tempo-radius-button: 9999px;
+	--tempo-radius-card: 8px;
+	--tempo-radius-badge: 4px;
+	--tempo-radius-input: 8px;
+	--tempo-radius-image: 8px;
+	--tempo-shadow-xs: 0 1px 2px rgb(23 23 23 / 0.08);
+	--tempo-shadow-sm: 0 2px 8px rgb(23 23 23 / 0.10);
+	--tempo-shadow-md: 0 8px 24px rgb(23 23 23 / 0.12);
+	--tempo-shadow-lg: 0 16px 40px rgb(23 23 23 / 0.16);
+	--tempo-shadow-xl: 0 24px 64px rgb(23 23 23 / 0.20);
+	--tempo-shadow-card: none;
+	--tempo-transition-fast: 120ms ease-out;
+	--tempo-transition-normal: 180ms ease-out;
+	--tempo-transition-slow: 240ms ease-out;
+	--tempo-font-heading: var(--tempo-font-accent);
+	--tempo-font-body: var(--tempo-font-primary);
+	--tempo-transition-base: var(--tempo-transition-normal);
+	--tempo-control: 2.75rem;
+	--tempo-sidebar: 16rem;
+	--tempo-mobile-bar: 4.5rem;
+}
+
+.dark-mode {
+	--tempo-color-bg: #161412;
+	--tempo-color-service-bg: var(--tempo-color-bg);
+	--tempo-color-service-text: var(--tempo-color-text);
+	--tempo-color-surface: #211E1A;
+	--tempo-color-bg-muted: #2B2621;
+	--tempo-color-text: #F7F1E9;
+	--tempo-color-text-secondary: #D5C9BB;
+	--tempo-color-text-muted: #B8AC9D;
+	--tempo-color-text-inverse: #161412;
+	--tempo-color-accent: #D6A365;
+	--tempo-color-accent-hover: #E5B57B;
+	--tempo-color-accent-active: #F1C891;
+	--tempo-color-accent-soft: #3B2B1D;
+	--tempo-color-secondary: #DDC2A9;
+	--tempo-color-secondary-accent-hover: #EAD3BF;
+	--tempo-color-secondary-accent-soft: #382D25;
+	--tempo-color-success: #8CD0AE;
+	--tempo-color-warning: #F0C17C;
+	--tempo-color-danger: #FF9D91;
+	--tempo-color-info: #A5CDEC;
+	--tempo-color-border: #4B433A;
+	--tempo-color-border-strong: #8D7F70;
+	--tempo-color-border-muted: #383129;
+}
