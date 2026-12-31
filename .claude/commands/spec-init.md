@@ -123,8 +123,9 @@ After the developer responds, write `.docs/product/features.md`:
 ### Шаг 1. Сам определи и сверь порт — не спрашивая разработчика
 
 1. Прочитай `../.env` (уровнем выше корня проекта): `HOST_PORT` и
-   `COMPOSE_PROJECT_NAME`. Контейнер сайта называется
-   `${COMPOSE_PROJECT_NAME}-web` (см. `../docker-compose.yml`).
+   `COMPOSE_PROJECT_NAME`. Контейнер сайта на этой установке —
+   `tempo-webserver` (compose-проект `tempo`, сервис `webserver`;
+   см. `../docker-compose.yml` и `docker ps`).
 2. Посмотри `docker ps` — какой порт на самом деле проброшен у этого контейнера
    (`0.0.0.0:ПОРТ->80/tcp`).
 3. Проверь, что сайт отвечает: `curl -s -o /dev/null -w "%{http_code}" http://localhost:[ПОРТ]/`.
@@ -164,7 +165,8 @@ After the developer responds, write `.docs/product/features.md`:
 Проект доступен по адресу **http://localhost:[HOST_PORT]/**
 
 Порт задаётся переменной `HOST_PORT` в `../.env` (уровнем выше корня проекта)
-и проброшен контейнером `[имя контейнера]` (`${COMPOSE_PROJECT_NAME}-web`).
+и проброшен контейнером `[имя контейнера]` (на этой установке —
+`tempo-webserver`).
 Если страница не открывается — проверь `docker ps`.
 
 Адрес выше — единственное место, где порт записан числом; его сверяет

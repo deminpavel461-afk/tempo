@@ -194,5 +194,6 @@ project/
 | Новый JS-модуль | `assets/js/modules/{module}.js` + импорт и вызов в `main.js` |
 | Стороннюю JS-библиотеку | скачать в `assets/js/vendor/`, подключать локально (не CDN) |
 | Загрузку файлов | сервис в `app/services/`, файлы — в `uploads/` |
+| Локальное Docker-окружение | файлы уровнем выше корня (`../docker-compose.yml`, `../.env`); описание — `.docs/app/local-docker.md` |
 | Новый вид изображений | пресет в `config/images.php`, загрузка через `app/services/images.php` (`.docs/modules/images.md`) |
 | Новую колонку-ссылку на `files` | строка в `FILE_REFERENCES` (`config/files.php`) — иначе файловый менеджер сочтёт файл неиспользуемым |
