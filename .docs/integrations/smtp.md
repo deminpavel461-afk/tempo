@@ -53,6 +53,7 @@ PHPMailer ставится через Composer (`composer.json`, `composer.lock`
 `vendor/` — нет). После клонирования и на сервере:
 
 ```bash
+# из каталога с ../docker-compose.yml
 docker compose exec webserver composer install
 ```
 
@@ -176,8 +177,9 @@ docker compose exec webserver composer install
 Письма реально проходят по SMTP, но остаются в Mailpit и никому не уходят.
 
 - SMTP из контейнера сайта: хост `mailpit`, порт `1025`, без шифрования и логина.
-- Веб-интерфейс: `http://localhost:<MAILPIT_UI_PORT>`, порт — в `../.env`.
+- Веб-интерфейс: `http://localhost:8032/` (`MAILPIT_UI_PORT` в `../.env`).
 - Готовые настройки — кнопка «Mailpit» в `/admin/smtp`.
+- Состав локального Docker-окружения — `.docs/app/local-docker.md`.
 
 Пока настройки не сохранены, транспорт выключен и письма остаются
 только в `storage/mail-log/`.

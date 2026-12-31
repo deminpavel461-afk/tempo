@@ -91,7 +91,22 @@ cp -R sdd-starter /path/to/www/my-project
 
 3. **Заполнить `config/app.php`** — `APP_NAME`, `APP_CURRENCY_SYMBOL`, `ADMIN_EMAIL`.
 
-4. **Проверить, что проект открывается.** Быстрый запуск без веб-сервера:
+4. **Проверить, что проект открывается.** Локально сайт поднимается Docker-окружением
+   уровнем выше корня проекта (`../.env`, `../docker-compose.yml`):
+
+```bash
+# из каталога с docker-compose.yml
+docker compose up -d --build
+docker compose exec webserver composer install
+docker compose exec webserver php migrate.php
+```
+
+   Сайт: `http://localhost:8082/` (`HOST_PORT`), Mailpit UI: `http://localhost:8032/`
+   (`MAILPIT_UI_PORT`). Compose-проект — `tempo`, контейнер сайта —
+   `tempo-webserver`, контейнер почты — `mailpit`. Подробности —
+   `.docs/app/local-docker.md`.
+
+   Быстрый smoke-тест без Docker и Apache:
 
 ```bash
 php -S 127.0.0.1:8000 dev-router.php
@@ -99,10 +114,9 @@ php -S 127.0.0.1:8000 dev-router.php
 
 `dev-router.php` нужен только для локального smoke-теста — под Apache
 маршрутизацию делает `.htaccess`. Директории `storage/` и `uploads/`
-   должны быть доступны на запись веб-серверу. База `database/database.sqlite`
-   создаётся автоматически при первом запросе. Сам файл базы в git не попадает
-   (см. `.gitignore`) — в репозитории лежат схема (`config/database.php`)
-   и демо-контент (`database/seeds/`).
+   должны быть доступны на запись веб-серверу. Схему создаёт `php migrate.php`;
+   файл `database/database.sqlite` в git не попадает (см. `.gitignore`) —
+   в репозитории лежат миграции и демо-контент (`database/seeds/`).
 
 5. **Наполнить базу демо-контентом** — три записи блога без обложек,
    чтобы публичная часть и админка были видны сразу:

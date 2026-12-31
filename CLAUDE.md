@@ -6,18 +6,20 @@
 
 ## Проект
 
-<!-- ЗАПОЛНИТЬ: название проекта и одно предложение о том, что это. -->
-<!-- Подробное описание — в .docs/product/product-overview.md -->
+TEMPO — интернет-магазин наручных часов и аксессуаров с редакционными
+материалами о часовом деле. Подробное описание — в `.docs/product/product-overview.md`.
 
 ---
 
 ## Локальная среда и тестирование в браузере
 
-Проект доступен по адресу **http://localhost:8081/**
+Проект доступен по адресу **http://localhost:8082/**
 
 Порт задаётся переменной `HOST_PORT` в `../.env` (уровнем выше корня проекта)
-и проброшен контейнером `store-project-web` (`${COMPOSE_PROJECT_NAME}-web`).
+и проброшен контейнером `tempo-webserver` (compose-проект `tempo`, сервис `webserver`).
+Mailpit UI — **http://localhost:8032/** (`MAILPIT_UI_PORT` в `../.env`), контейнер `mailpit`.
 Если страница не открывается — проверь `docker ps`.
+Состав локального окружения — `.docs/app/local-docker.md`.
 
 Числовой порт записан здесь и в `AGENTS.md`. Обе записи сверяет и обновляет
 `/spec-init`. В остальных командах, коде и документации бери порт из
@@ -57,6 +59,7 @@
 | Контроллеры | `.docs/app/controllers.md` |
 | Модели | `.docs/app/models.md` |
 | Шаблоны | `.docs/app/templates.md` |
+| Локальное Docker-окружение (порты, compose, Mailpit) | `.docs/app/local-docker.md` |
 | Выкладка на сервер, проверка хостинга (`server-check.php`) | `.docs/app/deployment.md` |
 | Публикация через `git push`: хук на сервере, миграции, правила выкладки (`/deploy-init`) | `.docs/app/git-deploy.md` |
 | Что не попадает в git: секреты, базы, хранилище (`.gitignore`) | `.docs/app/gitignore-info.md` |
